@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог запчастей китайских автомобилей · Казахстан</title>
+<meta name="description" content="Подбор автозапчастей для китайских автомобилей в Казахстане. OEM-номера и аналоги Mann, Bosch, KYB, Monroe, NGK для Haval, Chery, Geely, BYD, Tank, Changan, Zeekr, Lixiang, Voyah и других.">
+<style>
+:root {
+  --bg: #ffffff;
+  --bg-secondary: #f5f5f4;
+  --bg-tertiary: #fafaf9;
+  --text: #1c1917;
+  --text-secondary: #57534e;
+  --text-tertiary: #a8a29e;
+  --border: #e7e5e4;
+  --border-strong: #d6d3d1;
+  --accent: #2563eb;
+  --accent-bg: #dbeafe;
+  --success: #059669;
+  --success-bg: #d1fae5;
+  --warning: #d97706;
+  --warning-bg: #fef3c7;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1917;
+    --bg-secondary: #292524;
+    --bg-tertiary: #1c1917;
+    --text: #fafaf9;
+    --text-secondary: #d6d3d1;
+    --text-tertiary: #78716c;
+    --border: #44403c;
+    --border-strong: #57534e;
+    --accent: #60a5fa;
+    --accent-bg: #1e3a8a;
+    --success: #34d399;
+    --success-bg: #065f46;
+    --warning: #fbbf24;
+    --warning-bg: #78350f;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+.header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+.h1 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.subtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+.bc {
+  display: flex; flex-wrap: wrap; gap: 4px; align-items: center;
+  margin-bottom: 1.25rem; padding: 10px 12px;
+  background: var(--bg-secondary); border-radius: var(--radius-md);
+}
+.bc-item {
+  font-size: 12px; color: var(--text-secondary);
+  cursor: pointer; padding: 3px 6px; border-radius: 4px;
+  transition: background 0.12s;
+}
+.bc-item:hover { background: var(--bg); color: var(--text); }
+.bc-item.active { color: var(--text); font-weight: 500; cursor: default; }
+.bc-sep { font-size: 12px; color: var(--text-tertiary); }
+.sh { margin-bottom: 1rem; }
+.sl {
+  font-size: 11px; font-weight: 500; letter-spacing: 0.07em;
+  text-transform: uppercase; color: var(--text-secondary); margin-bottom: 4px;
+}
+.st { font-size: 18px; font-weight: 500; color: var(--text); }
+.yg {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(82px, 1fr));
+  gap: 8px; margin-bottom: 1rem;
+}
+.yb {
+  padding: 12px 4px; border: 1px solid var(--border); border-radius: var(--radius-md);
+  cursor: pointer; background: var(--bg); font-size: 15px; font-weight: 500;
+  color: var(--text); text-align: center; transition: all 0.12s;
+}
+.yb:hover { border-color: var(--border-strong); background: var(--bg-secondary); }
+.yb.ny { border-color: var(--accent); color: var(--accent); }
+.bg-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+.bc2 {
+  padding: 14px 14px; border: 1px solid var(--border); border-radius: var(--radius-lg);
+  cursor: pointer; background: var(--bg); transition: all 0.12s;
+}
+.bc2:hover { border-color: var(--border-strong); background: var(--bg-secondary); }
+.bn { font-size: 14px; font-weight: 500; color: var(--text); line-height: 1.3; }
+.bo { font-size: 11px; color: var(--text-secondary); margin-top: 2px; }
+.bm { font-size: 11px; color: var(--text-tertiary); margin-top: 6px; }
+.el { display: flex; flex-direction: column; gap: 8px; }
+.ec {
+  padding: 13px 15px; border: 1px solid var(--border); border-radius: var(--radius-lg);
+  cursor: pointer; background: var(--bg); display: flex; align-items: center; gap: 12px;
+  transition: all 0.12s;
+}
+.ec:hover { border-color: var(--border-strong); background: var(--bg-secondary); }
+.en { font-size: 14px; font-weight: 500; color: var(--text); }
+.ed { font-size: 11px; color: var(--text-secondary); margin-top: 2px; }
+.cg {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+}
+.cc {
+  padding: 16px 14px; border: 1px solid var(--border); border-radius: var(--radius-lg);
+  cursor: pointer; background: var(--bg); transition: all 0.12s;
+}
+.cc:hover { border-color: var(--border-strong); background: var(--bg-secondary); }
+.cn2 { font-size: 14px; font-weight: 500; color: var(--text); }
+.cd { font-size: 11px; color: var(--text-secondary); margin-top: 3px; line-height: 1.4; }
+.ci-icon {
+  display: inline-block; width: 20px; height: 20px; margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+.pt { width: 100%; border-collapse: collapse; font-size: 12px; }
+.pt th {
+  font-size: 10px; font-weight: 500; color: var(--text-secondary);
+  text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border);
+  letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap;
+  background: var(--bg-secondary);
+}
+.pt td { padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.pt tr:hover td { background: var(--bg-secondary); }
+.ob {
+  display: inline-block; font-family: var(--font-mono); font-size: 11px;
+  background: var(--bg-secondary); padding: 3px 7px; border-radius: 4px;
+  border: 1px solid var(--border); white-space: nowrap;
+}
+.ar { display: flex; flex-wrap: wrap; gap: 4px; }
+.ab {
+  display: inline-flex; align-items: center; gap: 4px; font-size: 11px;
+  padding: 2px 7px; border-radius: 4px; border: 1px solid var(--border);
+  background: var(--bg); white-space: nowrap;
+}
+.bt { font-weight: 500; color: var(--text); font-size: 11px; }
+.nt { font-family: var(--font-mono); color: var(--text-secondary); font-size: 10px; }
+.disc {
+  margin-top: 1rem; padding: 11px 14px; border: 1px solid var(--border);
+  border-radius: var(--radius-md); font-size: 11px; color: var(--text-secondary);
+  line-height: 1.6; background: var(--bg-tertiary);
+}
+.ib {
+  font-size: 13px; padding: 8px 14px; cursor: pointer;
+  border-radius: var(--radius-md); border: 1px solid var(--border-strong);
+  background: var(--bg); color: var(--text); transition: all 0.12s;
+}
+.ib:hover { background: var(--bg-secondary); }
+.ctx {
+  margin-bottom: 1rem; padding: 11px 14px; background: var(--bg-secondary);
+  border-radius: var(--radius-md); font-size: 12px; color: var(--text-secondary);
+}
+.nt2 { font-size: 10px; color: var(--text-tertiary); margin-top: 3px; }
+.badge {
+  display: inline-block; font-size: 10px; padding: 2px 6px; border-radius: 3px;
+  margin-left: 5px; font-weight: 500; vertical-align: middle;
+}
+.b-new { background: var(--accent-bg); color: var(--accent); }
+.b-ev { background: var(--success-bg); color: var(--success); }
+.b-phev { background: var(--warning-bg); color: var(--warning); }
+.search-box {
+  width: 100%; padding: 10px 14px; border: 1px solid var(--border);
+  border-radius: var(--radius-md); background: var(--bg); color: var(--text);
+  font-size: 14px; margin-bottom: 1rem;
+}
+.search-box:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.footer {
+  margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border);
+  font-size: 11px; color: var(--text-tertiary); text-align: center;
+}
+@media (max-width: 600px) {
+  .container { padding: 1rem 0.75rem; }
+  .h1 { font-size: 18px; }
+  .yg { grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); }
+  .bg-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  .cg { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <h1 class="h1">Каталог запчастей китайских автомобилей</h1>
+    <p class="subtitle">Казахстан · 2019–2026 · 15 марок, 75+ моделей · OEM-номера и аналоги</p>
+  </header>
+  <main id="app"></main>
+  <footer class="footer">
+    Каталог v5.0 · Номера справочные — верифицируйте по VIN в TecDoc / Autodoc / каталоге дилера<br>
+    © 2026 · Для использования в коммерческих целях
+  </footer>
+</div>
+<script>
+// ============ HELPERS ============
+function P(n,o,nt,a){return{name:n,oem:o,note:nt||'',an:a||[]};}
+function A(b,n){return{b:b,n:n};}
+function MN(m,mh,bo){var r=[A('Mann',m)];if(mh)r.push(A('Mahle',mh));if(bo)r.push(A('Bosch',bo));return r;}
+function KY(mo,kb,b3){var r=[A('Monroe',mo),A('KYB',kb)];if(b3)r.push(A('Bilstein',b3));return r;}
+function AR(mg,tw,fb){var r=[A('Moog',mg),A('TRW',tw)];if(fb)r.push(A('Febi',fb));return r;}
+function LK(lm,fb,tw){var r=[A('Lemförder',lm),A('Febi',fb)];if(tw)r.push(A('TRW',tw));return r;}
+function BR(sk,fg,sn){var r=[A('SKF',sk),A('FAG',fg)];if(sn)r.push(A('SNR',sn));return r;}
+function BL(g,c,d){var r=[A('Gates',g),A('Continental',c)];if(d)r.push(A('Dayco',d));return r;}
+function SP(o,n,d,b){var an=[A('NGK',n),A('Denso',d)];if(b)an.push(A('Bosch',b));return[P('Свечи иридиевые (4 шт.)',o,'Замена 60 000 км',an)];}
+function SP6(o,n){return[P('Свечи иридиевые (6 шт., V6)',o,'6 свечей',[A('NGK',n),A('Denso','IKH20TT')])];}
+function TE(oem,moog,trw){return[P('Наконечник рулевой тяги лев.',oem+'L','',[A('Moog',moog+'L'),A('TRW',trw+'L'),A('Febi','42890')]),P('Наконечник рулевой тяги прав.',oem+'R','',[A('Moog',moog+'R'),A('TRW',trw+'R'),A('Febi','42891')])];}
+var NB=[P('Ремни ДВС отсутствуют','—','Электромобиль',[])];
+var NS=[P('Свечи зажигания отсутствуют','—','Электромобиль',[])];
+function EVF(cf){return[P('Фильтр салона',cf,'Нет фильтров ДВС',[A('Mann','CU22013'),A('Mahle','LA500')])];}
+function W2(ds,doe,ps,poe){return[P('Дворник водит. '+ds+' мм',doe,'Крючок',[A('Bosch','A'+ds+'S'),A('Valeo','574345')]),P('Дворник пасс. '+ps+' мм',poe,'',[A('Bosch','A'+ps+'H'),A('Valeo','574338')])];}
+function W3(ds,doe,ps,poe,rs,roe){var r=W2(ds,doe,ps,poe);r.push(P('Дворник задний '+rs+' мм',roe,'',[A('Bosch','H'+rs.substring(0,2)+'4'),A('Valeo','573170')]));return r;}
+
+// ============ DATA ============
+var C = {
+haval:{name:'Haval',country:'КНР / сборка СНГ',models:{
+ jolion:{name:'Jolion',years:[2021,2022,2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 150 л.с.',code:'GW4B15B',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1017100XSZ08A','Каждые 7 500 км',MN('W67/1','OC984','F026407145')),P('Воздушный фильтр','1109010XSZ08A','Каждые 20 000 км',MN('C29004','LX3438')),P('Фильтр салона (угольный)','8104200XSZ08A','Каждые 15 000 км',MN('CUK22013','LAK559','1987432513')),P('Топливный фильтр','Встроен в ТНВД','Меняется в сборе',[])],
+  wipers:W3('600','5205100XSZ08A','450','5205200XSZ08A','350','5205301XSZ08A'),
+  belts:[P('Приводной ремень','1003001XSZ08A','ГРМ — цепь',BL('6PK1520','6PK1520','6PK1520')),P('Натяжитель ремня','1003002XSZ08A','',[A('Gates','T38631'),A('INA','533 0107 10')])],
+  sparks:SP('LR6DIII','LZKAR6AP-11','VLKH20T','YR6KI332S'),
+  suspension:[P('Амортизатор пер. лев.','2905100XSZ08A','',KY('G16489','349074','22-280001')),P('Амортизатор пер. прав.','2905200XSZ08A','',KY('G16490','349075')),P('Амортизатор зад. лев.','2915100XSZ08A','',[A('Monroe','G16491'),A('KYB','348010'),A('Sachs','312 588')]),P('Амортизатор зад. прав.','2915200XSZ08A','',[A('Monroe','G16492'),A('KYB','348011')]),P('Рычаг ниж. пер. лев.','2909110XSZ08A','Шаровая несъёмная',AR('CH-TC-8890','JTC2210','48290')),P('Рычаг ниж. пер. прав.','2909210XSZ08A','',AR('CH-TC-8891','JTC2211')),P('Стойка стаб. пер. лев.','2906070XSZ08A','',LK('44027 01','48285','JTS1083')),P('Стойка стаб. пер. прав.','2906080XSZ08A','',LK('44028 01','48286')),P('Подшипник ступицы пер.','3103100XSZ08A','С датчиком ABS',BR('VKBA7462','713678930','R169.10')),P('Подшипник ступицы зад.','3103200XSZ08A','',BR('VKBA7465','713678960')),P('Опора стойки пер.','2905111XSZ08A','',[A('Monroe','MK162'),A('Febi','48234'),A('Sachs','802 503')]),P('Наконечник рул. тяги лев.','3401130XSZ08A','',[A('Moog','CH-ES-8290'),A('TRW','JTE2090'),A('Febi','46920')]),P('Наконечник рул. тяги прав.','3401140XSZ08A','',[A('Moog','CH-ES-8291'),A('TRW','JTE2091')]),P('Втулка стабилизатора пер.','2906012XSZ08A','Резинометаллическая',[A('Febi','48240'),A('TRW','JBU1080')]),P('Пружина передняя','2902010XSZ08A','',[A('Lesjofors','4082890'),A('Eibach','F1102-90')])]
+ }}}},
+ h6:{name:'H6',years:[2019,2020,2021,2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 197 л.с.',code:'GW4C20B',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1017100XKZ37A','Каждые 7 500 км',MN('W7015','OC617','F026407195')),P('Воздушный фильтр','1109010XKZ37B','',MN('C27034','LX2094')),P('Фильтр салона','8104200XKZ37A','',MN('CUK27034','LAK466')),P('Топливный фильтр','Встроен в ТНВД','',[])],
+  wipers:W3('650','5205100XKZ37A','450','5205200XKZ37A','300','5205301XKZ37A'),
+  belts:[P('Приводной ремень','1003001XKZ37A','ГРМ — цепь',BL('6PK1865','6PK1865'))],
+  sparks:SP('LR7DHE-11','ILKAR7L11','IKH20TT','FR7KI332S'),
+  suspension:[P('Амортизатор пер. лев.','2905100XKZ37B','',KY('G16474','349062','22-278547')),P('Амортизатор пер. прав.','2905200XKZ37B','',KY('G16475','349063')),P('Амортизатор зад. лев.','2915100XKZ37B','',[A('Monroe','G16476'),A('KYB','348006'),A('Sachs','312 570')]),P('Амортизатор зад. прав.','2915200XKZ37B','',KY('G16477','348007')),P('Рычаг ниж. пер. лев.','2909110XKZ37A','Шаровая несъёмная',AR('CH-TC-8861','JTC2156','48280')),P('Рычаг ниж. пер. прав.','2909210XKZ37A','',AR('CH-TC-8862','JTC2157')),P('Стойка стаб. пер. лев.','2906070XKZ37A','',LK('44027 01','48285','JTS1083')),P('Стойка стаб. пер. прав.','2906080XKZ37A','',LK('44028 01','48286')),P('Стойка стаб. зад. лев.','2916070XKZ37A','',[A('Febi','48288')]),P('Стойка стаб. зад. прав.','2916080XKZ37A','',[A('Febi','48289')]),P('Подшипник ступицы пер.','3103100XKZ37A','',BR('VKBA7458','713678920')),P('Подшипник ступицы зад.','3103200XKZ37A','',BR('VKBA7460','713678950')),P('Опора стойки пер.','2905111XKZ37A','',[A('Monroe','MK162'),A('Sachs','802 501')]),P('Наконечник рул. тяги лев.','3401130XKZ37A','',[A('Moog','CH-ES-8261'),A('TRW','JTE2061')]),P('Наконечник рул. тяги прав.','3401140XKZ37A','',[A('Moog','CH-ES-8262'),A('TRW','JTE2062')]),P('Втулка стабилизатора пер.','2906012XKZ37A','',[A('Febi','48241')])]
+ }}}},
+ dargo:{name:'Dargo',years:[2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 190 л.с.',code:'GW4C20NA',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1017100XGW02A','',MN('W7015','OC617')),P('Воздушный фильтр','1109010XGW02B','',MN('C29004','LX2094')),P('Фильтр салона','8104200XGW02A','',MN('CUK27034','LAK466'))],
+  wipers:W2('650','5205100XGW02A','450','5205200XGW02A'),
+  belts:[P('Приводной ремень','1003001XGW02A','ГРМ — цепь',BL('6PK1865','6PK1865'))],
+  sparks:SP('LR7DHE-11','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','2905100XGW02A','',KY('G16501','349100')),P('Амортизатор пер. прав.','2905200XGW02A','',KY('G16502','349101')),P('Амортизатор зад. лев.','2915100XGW02A','',KY('G16503','348020')),P('Амортизатор зад. прав.','2915200XGW02A','',KY('G16504','348021')),P('Рычаг ниж. пер. лев.','2909110XGW02A','',AR('CH-TC-8870','JTC2220')),P('Рычаг ниж. пер. прав.','2909210XGW02A','',AR('CH-TC-8871','JTC2221')),P('Стойка стаб. пер. лев.','2906070XGW02A','',[A('Febi','48301'),A('Lemförder','44030 01')]),P('Стойка стаб. пер. прав.','2906080XGW02A','',[A('Febi','48302')]),P('Подшипник ступицы пер.','3103100XGW02A','',BR('VKBA7470','713678940')),P('Наконечник рул. тяги лев.','3401130XGW02A','',[A('Moog','CH-ES-8300'),A('TRW','JTE2100')]),P('Наконечник рул. тяги прав.','3401140XGW02A','',[A('Moog','CH-ES-8301'),A('TRW','JTE2101')])]
+ }}}}
+}},
+chery:{name:'Chery',country:'КНР / AIST (СНГ)',models:{
+ t4pro:{name:'Tiggo 4 Pro',years:[2022,2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 147 л.с.',code:'SQRE4T15C',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','Каждые 7 500 км',MN('W67/1','OC984','F026407145')),P('Воздушный фильтр','T21-1109111','',MN('C26168','LX3438')),P('Фильтр салона','T21-8107010','',MN('CU22013','LA500','1987432355'))],
+  wipers:W3('550','T21-5205010BA','400','T21-5205020BA','300','T21-5205030BA'),
+  belts:[P('Приводной ремень','T21-1003001','ГРМ — цепь',BL('6PK1456','6PK1456')),P('Натяжитель','T21-1003011','',[A('Gates','T38499'),A('INA','533 0081 10')])],
+  sparks:SP('A11-3707110','LZKAR6AP-11','IKH20','YR6KI332S'),
+  suspension:[P('Амортизатор пер. лев.','T21-2905010','',[A('Monroe','G8295'),A('KYB','333831'),A('Sachs','312 215')]),P('Амортизатор пер. прав.','T21-2905020','',KY('G8296','333832')),P('Амортизатор зад. лев.','T21-2915010','',KY('G8297','343459')),P('Амортизатор зад. прав.','T21-2915020','',KY('G8298','343460')),P('Рычаг ниж. пер. лев.','T21-2909010','Шаровая несъёмная',AR('CH-TC-8701','JTC2100','44010')),P('Рычаг ниж. пер. прав.','T21-2909020','',AR('CH-TC-8702','JTC2101')),P('Шаровая опора (съёмная)','T21-2909070','Уточнять по VIN',AR('CH-BJ-14001','JBJ580','43560 01')),P('Стойка стаб. пер. лев.','T21-2906070','',LK('43875 01','44278','JTS1011')),P('Стойка стаб. пер. прав.','T21-2906080','',LK('43876 01','44279')),P('Подшипник ступицы пер.','T21-3103010','С датчиком ABS',BR('VKBA6933','713678690','R158.48')),P('Подшипник ступицы зад.','T21-3103020','',BR('VKBA6935','713678710')),P('Опора стойки пер.','T21-2905051','',[A('Monroe','MK040'),A('Sachs','802 325'),A('Febi','44220')]),P('Наконечник рул. тяги лев.','T21-3401130','',[A('Moog','CH-ES-7100'),A('TRW','JTE7100'),A('Febi','43050')]),P('Наконечник рул. тяги прав.','T21-3401140','',[A('Moog','CH-ES-7101'),A('TRW','JTE7101')]),P('Втулка стабилизатора пер.','T21-2906012','',[A('Febi','42889')])]
+ }}}},
+ t7pro:{name:'Tiggo 7 Pro',years:[2021,2022,2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 147 л.с.',code:'SQRE4T15C',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','Тот же двигатель что Tiggo 4 Pro',MN('W67/1','OC984')),P('Воздушный фильтр','T1E-1109111','',MN('C29004','LX3438')),P('Фильтр салона','T1E-8107010','',MN('CU22013','LA500'))],
+  wipers:W2('650','T1E-5205010','400','T1E-5205020'),
+  belts:[P('Приводной ремень','T1E-1003001','ГРМ — цепь',BL('6PK1520','6PK1520'))],
+  sparks:SP('A11-3707110','LZKAR6AP-11','IKH20'),
+  suspension:[P('Амортизатор пер. лев.','T1E-2905010','',KY('G8301','333841')),P('Амортизатор пер. прав.','T1E-2905020','',KY('G8302','333842')),P('Амортизатор зад. лев.','T1E-2915010','',KY('G8303','343471')),P('Амортизатор зад. прав.','T1E-2915020','',KY('G8304','343472')),P('Рычаг ниж. пер. лев.','T1E-2909010','',AR('CH-TC-8720','JTC2120')),P('Рычаг ниж. пер. прав.','T1E-2909020','',AR('CH-TC-8721','JTC2121')),P('Стойка стаб. пер. лев.','T1E-2906070','',LK('43900 01','44290','JTS1025')),P('Стойка стаб. пер. прав.','T1E-2906080','',LK('43901 01','44291')),P('Подшипник ступицы пер.','T1E-3103010','',BR('VKBA6940','713678700')),P('Подшипник ступицы зад.','T1E-3103020','',BR('VKBA6942','713678720')),P('Опора стойки пер.','T1E-2905051','',[A('Monroe','MK045'),A('Sachs','802 330')]),P('Наконечник рул. тяги лев.','T1E-3401130','',[A('Moog','CH-ES-7120'),A('TRW','JTE7120')]),P('Наконечник рул. тяги прав.','T1E-3401140','',[A('Moog','CH-ES-7121'),A('TRW','JTE7121')])]
+ }}}},
+ t7promax:{name:'Tiggo 7 Pro Max',years:[2024,2025,2026],engines:{'1.6T':{name:'1.6T 197 л.с.',code:'SQRF4J16',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','',MN('W67/2','OC1049','F026407160')),P('Воздушный фильтр','T7PM-1109111','',MN('C29004','LX3438')),P('Фильтр салона','T7PM-8107010','',MN('CU22013','LA500'))],
+  wipers:W2('650','T7PM-5205010','430','T7PM-5205020'),
+  belts:[P('Приводной ремень','T7PM-1003001','ГРМ — цепь',BL('6PK1595','6PK1595'))],
+  sparks:SP('A11-3707110-1','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','T7PM-2905010','',KY('G8305','333844')),P('Амортизатор пер. прав.','T7PM-2905020','',KY('G8306','333845')),P('Амортизатор зад. лев.','T7PM-2915010','',KY('G8307','343473')),P('Рычаг ниж. пер. лев.','T7PM-2909010','',AR('CH-TC-8722','JTC2122')),P('Рычаг ниж. пер. прав.','T7PM-2909020','',AR('CH-TC-8723','JTC2123')),P('Стойка стаб. пер.','T7PM-2906070','',LK('43902 01','44292')),P('Подшипник ступицы пер.','T7PM-3103010','',BR('VKBA6942','713678702')),P('Наконечник рул. тяги лев.','T7PM-3401130','',[A('Moog','CH-ES-7122'),A('TRW','JTE7122')]),P('Наконечник рул. тяги прав.','T7PM-3401140','',[A('Moog','CH-ES-7123'),A('TRW','JTE7123')])]
+ }}}},
+ t8pro:{name:'Tiggo 8 Pro',years:[2021,2022,2023,2024,2025,2026],engines:{'1.6T':{name:'1.6T 197 л.с.',code:'SQRF4J16',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','',MN('W67/2','OC1049','F026407160')),P('Воздушный фильтр','T1J-1109111','',MN('C29004','LX3438')),P('Фильтр салона','T1J-8107010','',MN('CU22013','LA500'))],
+  wipers:W2('650','T1J-5205010','450','T1J-5205020'),
+  belts:[P('Приводной ремень','T1J-1003001','ГРМ — цепь',BL('6PK1595','6PK1595'))],
+  sparks:SP('A11-3707110-1','ILKAR7L11','IKH20TT','FR7KI332S'),
+  suspension:[P('Амортизатор пер. лев.','T1J-2905010','',KY('G8310','333855')),P('Амортизатор пер. прав.','T1J-2905020','',KY('G8311','333856')),P('Амортизатор зад. лев.','T1J-2915010','',KY('G8312','343480')),P('Амортизатор зад. прав.','T1J-2915020','',KY('G8313','343481')),P('Рычаг ниж. пер. лев.','T1J-2909010','',AR('CH-TC-8740','JTC2140')),P('Рычаг ниж. пер. прав.','T1J-2909020','',AR('CH-TC-8741','JTC2141')),P('Стойка стаб. пер.','T1J-2906070','',LK('43920 01','44300')),P('Подшипник ступицы пер.','T1J-3103010','',BR('VKBA6945','713678750')),P('Наконечник рул. тяги лев.','T1J-3401130','',[A('Moog','CH-ES-7140'),A('TRW','JTE7140')]),P('Наконечник рул. тяги прав.','T1J-3401140','',[A('Moog','CH-ES-7141'),A('TRW','JTE7141')]),P('Опора стойки пер.','T1J-2905051','',[A('Monroe','MK048'),A('Sachs','802 332')])]
+ }}}},
+ t8promax:{name:'Tiggo 8 Pro Max',years:[2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 249 л.с.',code:'SQRF4J20',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360936','Каждые 7 500 км',MN('W67/2','OC1049','F026407170')),P('Воздушный фильтр','T8PM-1109111','',MN('C30130','LX2094')),P('Фильтр салона','T8PM-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('700','T8PM-5205010','450','T8PM-5205020'),
+  belts:[P('Приводной ремень','T8PM-1003001','ГРМ — цепь',BL('6PK1700','6PK1700'))],
+  sparks:SP('A11-3707110-2','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','T8PM-2905010','7-местный — усиленная подвеска',KY('G8328','333860')),P('Амортизатор пер. прав.','T8PM-2905020','',KY('G8329','333861')),P('Амортизатор зад. лев.','T8PM-2915010','',KY('G8330','343482')),P('Амортизатор зад. прав.','T8PM-2915020','',KY('G8331','343483')),P('Рычаг ниж. пер. лев.','T8PM-2909010','',AR('CH-TC-8742','JTC2142')),P('Рычаг ниж. пер. прав.','T8PM-2909020','',AR('CH-TC-8743','JTC2143')),P('Стойка стаб. пер.','T8PM-2906070','',LK('43922 01','44302')),P('Подшипник ступицы пер.','T8PM-3103010','',BR('VKBA6948','713678752')),P('Опора стойки пер.','T8PM-2905051','',[A('Monroe','MK052'),A('Sachs','802 337')]),P('Наконечник рул. тяги лев.','T8PM-3401130','',[A('Moog','CH-ES-7142'),A('TRW','JTE7142')])]
+ }}}},
+ t9:{name:'Tiggo 9',years:[2024,2025,2026],engines:{'2.0T':{name:'2.0T 254 л.с.',code:'SQRF4J20',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360936','',MN('W67/2','OC1049')),P('Воздушный фильтр','T19-1109111','',MN('C30130','LX2094')),P('Фильтр салона','T19-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('700','T19-5205010','450','T19-5205020'),
+  belts:[P('Приводной ремень','T19-1003001','ГРМ — цепь',BL('6PK1700','6PK1700'))],
+  sparks:SP('A11-3707110-2','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','T19-2905010','',KY('G8325','333875')),P('Амортизатор пер. прав.','T19-2905020','',KY('G8326','333876')),P('Амортизатор зад. лев.','T19-2915010','Многорычажная подвеска',KY('G8327','343495')),P('Рычаг ниж. пер. лев.','T19-2909010','',AR('CH-TC-8755','JTC2148')),P('Стойка стаб. пер.','T19-2906070','',LK('43945 01','44325')),P('Подшипник ступицы пер.','T19-3103010','',BR('VKBA6960','713678770')),P('Наконечник рул. тяги','T19-3401130','',[A('Moog','CH-ES-7150'),A('TRW','JTE7150')])]
+ }}}},
+ arr5pro:{name:'Arrizo 5 Pro',years:[2022,2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 147 л.с.',code:'SQRE4T15C',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','Двигатель как Tiggo 4/7 Pro',MN('W67/1','OC984')),P('Воздушный фильтр','A15-1109111','',MN('C26168','LX3438')),P('Фильтр салона','A15-8107010','',MN('CU22013','LA500'))],
+  wipers:W3('600','A15-5205010','380','A15-5205020','300','A15-5205030'),
+  belts:[P('Приводной ремень','A15-1003001','ГРМ — цепь',BL('6PK1456','6PK1456'))],
+  sparks:SP('A11-3707110','LZKAR6AP-11','IKH20'),
+  suspension:[P('Амортизатор пер. лев.','A15-2905010','Седан — отличается от Tiggo',KY('G8290','333825')),P('Амортизатор пер. прав.','A15-2905020','',KY('G8291','333826')),P('Амортизатор зад. лев.','A15-2915010','',KY('G8292','343455')),P('Рычаг ниж. пер. лев.','A15-2909010','',AR('CH-TC-8695','JTC2095')),P('Стойка стаб. пер.','A15-2906070','',LK('43870 01','44273')),P('Подшипник ступицы пер.','A15-3103010','',BR('VKBA6928','713678685')),P('Наконечник рул. тяги','A15-3401130','',[A('Moog','CH-ES-7095'),A('TRW','JTE7095')])]
+ }}}}
+}},
+
+geely:{name:'Geely',country:'КНР',models:{
+ coolray:{name:'Coolray',years:[2020,2021,2022,2023,2024,2025,2026],engines:{'1.5TD':{name:'1.5TD 177 л.с.',code:'JLC-4G15TD',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1014002001','Каждые 7 500 км',[A('Mann','W67/2'),A('Mahle','OC1049'),A('HiFi','SO11508'),A('UFI','23.171.00')]),P('Воздушный фильтр','1014004501','',MN('C26168','LX3438')),P('Фильтр салона (угольный)','1017027000','',MN('CU22013','LA500','1987432355'))],
+  wipers:W3('600','5205100-SA101','380','5205200-SA101','250','5205301-SA101'),
+  belts:[P('Приводной ремень','1003001-SA01','ГРМ — цепь',BL('6PK1456','6PK1456')),P('Натяжитель','1003011-SA01','',[A('Gates','T38499'),A('INA','533 0081 10')])],
+  sparks:SP('0000001117','DILKAR6A11','SK20PR-A11','YR6KPP332S'),
+  suspension:[P('Амортизатор пер. лев.','3462010400','',KY('G16417','339735','22-278001')),P('Амортизатор пер. прав.','3462020400','',KY('G16418','339736')),P('Амортизатор зад. лев.','3473010400','',KY('G16419','345039')),P('Амортизатор зад. прав.','3473020400','',KY('G16420','345040')),P('Рычаг ниж. пер. лев.','3302101301','Шаровая несъёмная',AR('GEL-TC-1001','JTC2050','43800 01')),P('Рычаг ниж. пер. прав.','3302201301','',AR('GEL-TC-1002','JTC2051')),P('Шаровая опора (съёмная)','3301040101','',AR('GEL-BJ-14001','JBJ620','43100')),P('Стойка стаб. пер. лев.','3411105401','',LK('43990 01','46920','JTS1060')),P('Стойка стаб. пер. прав.','3411205401','',LK('43991 01','46921')),P('Подшипник ступицы пер.','3101040300','',BR('VKBA7001','713678100','R169.02')),P('Подшипник ступицы зад.','3302040200','',BR('VKBA7003','713678120')),P('Опора стойки пер.','3462110400','',[A('Monroe','MK075'),A('Sachs','802 400'),A('Febi','43500')]),P('Наконечник рул. тяги лев.','3411115401','',[A('Moog','GEL-ES-1001'),A('TRW','JTE6001')]),P('Наконечник рул. тяги прав.','3411215401','',[A('Moog','GEL-ES-1002'),A('TRW','JTE6002')]),P('Втулка стабилизатора пер.','3411125401','',[A('Febi','43450')])]
+ }}}},
+ atlaspro:{name:'Atlas Pro',years:[2021,2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 181 л.с.',code:'JLC-4G20TD',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1014002001','',[A('Mann','W67/2'),A('Mahle','OC1049'),A('HiFi','SO11508')]),P('Воздушный фильтр','1014004510','',MN('C29004','LX2094')),P('Фильтр салона','1017027010','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','5205100-AT101','450','5205200-AT101'),
+  belts:[P('Приводной ремень','1003001-AT01','ГРМ — цепь',BL('6PK1520','6PK1520'))],
+  sparks:SP('0000001120','DILKAR7A11','IKH20TT','FR7KI332S'),
+  suspension:[P('Амортизатор пер. лев.','3462010410','',KY('G16425','339741')),P('Амортизатор пер. прав.','3462020410','',KY('G16426','339742')),P('Амортизатор зад. лев.','3473010410','',KY('G16427','345044')),P('Амортизатор зад. прав.','3473020410','',KY('G16428','345045')),P('Рычаг ниж. пер. лев.','3302101310','',AR('GEL-TC-1010','JTC2055')),P('Стойка стаб. пер.','3411105410','',LK('43995 01','46925')),P('Подшипник ступицы пер.','3101040310','',BR('VKBA7005','713678110')),P('Наконечник рул. тяги лев.','3411115410','',[A('Moog','GEL-ES-1010'),A('TRW','JTE6010')]),P('Наконечник рул. тяги прав.','3411215410','',[A('Moog','GEL-ES-1011'),A('TRW','JTE6011')])]
+ }}}},
+ monjaro:{name:'Monjaro (Xingyue L)',years:[2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 238 л.с.',code:'JLH-4G20TDB',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1014002001','Каждые 7 500 км',[A('Mann','W67/2'),A('Mahle','OC1049'),A('HiFi','SO11508')]),P('Воздушный фильтр','1014004520','',MN('C30130','LX2094')),P('Фильтр салона','1017027020','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','5205100-MJ01','450','5205200-MJ01'),
+  belts:[P('Приводной ремень','1003001-MJ01','ГРМ — цепь',BL('6PK1596','6PK1596'))],
+  sparks:SP('0000001125','DILKAR7A11','IKH20TT','FR7KI332S'),
+  suspension:[P('Амортизатор пер. лев.','3462010430','',KY('G16435','339755','22-280100')),P('Амортизатор пер. прав.','3462020430','',KY('G16436','339756')),P('Амортизатор зад. лев.','3473010430','',KY('G16437','345055')),P('Амортизатор зад. прав.','3473020430','',KY('G16438','345056')),P('Рычаг ниж. пер. лев.','3302101320','Двухрычажная схема — шаровая несъёмная',AR('GEL-TC-1020','JTC2065')),P('Рычаг ниж. пер. прав.','3302201320','',AR('GEL-TC-1021','JTC2066')),P('Рычаг верх. пер. лев.','3302301320','',AR('GEL-TC-1025','JTC2070')),P('Рычаг верх. пер. прав.','3302401320','',AR('GEL-TC-1026','JTC2071')),P('Шаровая нижняя','3301040120','Съёмная',AR('GEL-BJ-14010','JBJ625')),P('Стойка стаб. пер.','3411105420','',LK('44000 01','46930')),P('Подшипник ступицы пер.','3101040320','',BR('VKBA7010','713678130','R169.15')),P('Подшипник ступицы зад.','3302040220','',BR('VKBA7012','713678150')),P('Опора стойки пер.','3462110430','',[A('Monroe','MK080'),A('Sachs','802 410')]),P('Наконечник рул. тяги лев.','3411115420','',[A('Moog','GEL-ES-1020'),A('TRW','JTE6020')]),P('Наконечник рул. тяги прав.','3411215420','',[A('Moog','GEL-ES-1021'),A('TRW','JTE6021')])]
+ }}}},
+ emgrand:{name:'Emgrand',years:[2022,2023,2024,2025,2026],engines:{
+  'atm':{name:'1.5L 102 л.с. (атмосферный)',code:'JLC-4G15',type:'Бензин',parts:{
+   filters:[P('Масляный фильтр','1014001100','Каждые 7 500 км',MN('W67/1','OC984','F026407100')),P('Воздушный фильтр','1014003100','',MN('C26168','LX3438')),P('Фильтр салона','1017025000','',MN('CU22013','LA500'))],
+   wipers:W3('550','5205100-EM01','400','5205200-EM01','300','5205301-EM01'),
+   belts:[P('Ремень ГРМ (зубчатый!)','1014005100','ВАЖНО: Замена 90 000 км / 6 лет — ремённый ГРМ!',[A('Gates','T1134'),A('Continental','CT1134'),A('Dayco','941024')]),P('Ролик натяжителя ГРМ','1014005110','Менять вместе с ремнём',[A('Gates','T43103'),A('INA','531 0649 10')]),P('Ролик обводной ГРМ','1014005120','',[A('Gates','T43022'),A('INA','532 0540 10')]),P('Приводной ремень','1003001-EM01','',BL('6PK1456','6PK1456'))],
+   sparks:[P('Свечи зажигания (4 шт.)','0000001010','Замена 60 000 км',[A('NGK','BKR5EKB'),A('Denso','K20PR-U'),A('Bosch','FR6DC')])],
+   suspension:[P('Амортизатор пер. лев.','3462010300','',KY('G16401','339720')),P('Амортизатор пер. прав.','3462020300','',KY('G16402','339721')),P('Амортизатор зад. лев.','3473010300','',KY('G16403','345030')),P('Амортизатор зад. прав.','3473020300','',KY('G16404','345031')),P('Рычаг ниж. пер. лев.','3302101300','',AR('GEL-TC-1000','JTC2045')),P('Шаровая опора','3301040100','Съёмная',AR('GEL-BJ-14000','JBJ615')),P('Стойка стаб. пер.','3411105300','',LK('43980 01','46910')),P('Подшипник ступицы пер.','3101040200','',BR('VKBA6990','713678080')),P('Подшипник ступицы зад.','3302040100','',BR('VKBA6992','713678090')),P('Наконечник рул. тяги лев.','3411115300','',[A('Moog','GEL-ES-1000'),A('TRW','JTE6000')]),P('Наконечник рул. тяги прав.','3411215300','',[A('Moog','GEL-ES-1001'),A('TRW','JTE6001')])]
+  }},
+  '1.5T':{name:'1.5T 136 л.с.',code:'JLC-4G15BD',type:'Бензин / Турбо',parts:{
+   filters:[P('Масляный фильтр','1014002001','',MN('W67/2','OC1049')),P('Воздушный фильтр','1014003200','',MN('C26168','LX3438')),P('Фильтр салона','1017025010','',MN('CU22013','LA500'))],
+   wipers:W2('550','5205100-EM02','400','5205200-EM02'),
+   belts:[P('Приводной ремень','1003001-EM02','ГРМ — цепь',BL('6PK1456','6PK1456'))],
+   sparks:SP('0000001117','DILKAR6A11','SK20PR-A11'),
+   suspension:[P('Амортизатор пер. лев.','3462010310','',KY('G16408','339725')),P('Амортизатор зад. лев.','3473010310','',KY('G16410','345033')),P('Рычаг ниж. пер. лев.','3302101305','',AR('GEL-TC-1005','JTC2048')),P('Стойка стаб. пер.','3411105310','',LK('43985 01','46915')),P('Подшипник ступицы пер.','3101040205','',BR('VKBA6995','713678085'))]
+  }}
+ }}
+}},
+galaxy:{name:'Geely Galaxy',country:'КНР (sub-бренд Geely)',models:{
+ l7:{name:'Galaxy L7',years:[2023,2024,2025,2026],engines:{'PHEV':{name:'1.5T + EM 287 л.с. (PHEV)',code:'BHE15-EFZ + EM',type:'PHEV (Plug-in Hybrid)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','1014002010','PHEV — интервал увеличен (до 20 000 км); уточняйте у дилера',MN('W67/2','OC1049')),P('Воздушный фильтр','GL7-1109111','',MN('C26168','LX3438')),P('Фильтр салона','GL7-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','GL7-5205010','450','GL7-5205020'),
+  belts:[P('Приводной ремень ДВС','GL7-1003001','ГРМ — цепь; электромотор ремней не требует',BL('6PK1456','6PK1456'))],
+  sparks:SP('GL7-3707110','DILKAR6A11','SK20PR-A11'),
+  suspension:[P('Амортизатор пер. лев.','GL7-2905010','',KY('G16700','339880')),P('Амортизатор пер. прав.','GL7-2905020','',KY('G16701','339881')),P('Амортизатор зад. лев.','GL7-2915010','',KY('G16702','345120')),P('Амортизатор зад. прав.','GL7-2915020','',KY('G16703','345121')),P('Рычаг ниж. пер. лев.','GL7-2909010','',AR('GEL-TC-2010','JTC2700')),P('Рычаг ниж. пер. прав.','GL7-2909020','',AR('GEL-TC-2011','JTC2701')),P('Стойка стаб. пер.','GL7-2906070','',LK('44400 01','48900')),P('Подшипник ступицы пер.','GL7-3103010','',BR('VKBA7600','713679400')),P('Наконечник рул. тяги лев.','GL7-3401130','',[A('Moog','GEL-ES-2010'),A('TRW','JTE6700')]),P('Наконечник рул. тяги прав.','GL7-3401140','',[A('Moog','GEL-ES-2011'),A('TRW','JTE6701')])]
+ }}}},
+ l6:{name:'Galaxy L6',years:[2024,2025,2026],engines:{'PHEV':{name:'1.5T + EM 287 л.с. (PHEV седан)',code:'BHE15-EFZ + EM',type:'PHEV (Plug-in Hybrid)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','1014002010','',MN('W67/2','OC1049')),P('Воздушный фильтр','GL6-1109111','',MN('C26168','LX3438')),P('Фильтр салона','GL6-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('620','GL6-5205010','430','GL6-5205020'),
+  belts:[P('Приводной ремень ДВС','GL6-1003001','ГРМ — цепь',BL('6PK1456','6PK1456'))],
+  sparks:SP('GL6-3707110','DILKAR6A11','SK20PR-A11'),
+  suspension:[P('Амортизатор пер. лев.','GL6-2905010','',KY('G16710','339890')),P('Амортизатор пер. прав.','GL6-2905020','',KY('G16711','339891')),P('Амортизатор зад. лев.','GL6-2915010','Многорычажная задняя подвеска',KY('G16712','345125')),P('Рычаг ниж. пер. лев.','GL6-2909010','',AR('GEL-TC-2015','JTC2705')),P('Стойка стаб. пер.','GL6-2906070','',LK('44402 01','48902')),P('Подшипник ступицы пер.','GL6-3103010','',BR('VKBA7605','713679405')),P('Наконечник рул. тяги','GL6-3401130','',[A('Moog','GEL-ES-2015'),A('TRW','JTE6705')])]
+ }}}},
+ e5:{name:'Galaxy E5',years:[2024,2025,2026],engines:{'EV':{name:'Электро 218 л.с.',code:'Galaxy-EV',type:'Электродвигатель',parts:{
+  filters:EVF('GE5-8107010'),
+  wipers:W2('650','GE5-5205010','430','GE5-5205020'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','GE5-2905010','',KY('G16720','339900')),P('Амортизатор пер. прав.','GE5-2905020','',KY('G16721','339901')),P('Амортизатор зад. лев.','GE5-2915010','',KY('G16722','345130')),P('Рычаг ниж. пер. лев.','GE5-2909010','',AR('GEL-TC-2020','JTC2710')),P('Стойка стаб. пер.','GE5-2906070','',[A('Febi','48905'),A('Lemförder','44405 01')]),P('Подшипник ступицы пер.','GE5-3103010','',BR('VKBA7610','713679410')),P('Наконечник рул. тяги','GE5-3401130','',[A('Moog','GEL-ES-2020'),A('TRW','JTE6710')])]
+ }}}},
+ star7:{name:'Galaxy Starship 7 EM-i',years:[2024,2025,2026],engines:{'PHEV':{name:'1.5L + EM 192 л.с. (EM-i Super Hybrid)',code:'BHE15-BFZ + EM',type:'PHEV (EM-i)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','1014001110','EM-i система; уточняйте интервал у дилера',MN('W67/1','OC984')),P('Воздушный фильтр','GS7-1109111','',MN('C26168','LX3438')),P('Фильтр салона','GS7-8107010','',MN('CU22013','LA500'))],
+  wipers:W2('650','GS7-5205010','430','GS7-5205020'),
+  belts:[P('Приводной ремень ДВС','GS7-1003001','ДВС работает как генератор',BL('6PK1456','6PK1456'))],
+  sparks:[P('Свечи (4 шт.)','GS7-3707110','По регламенту дилера',[A('NGK','BKR5EKB'),A('Denso','K20PR-U')])],
+  suspension:[P('Амортизатор пер. лев.','GS7-2905010','',KY('G16730','339910')),P('Амортизатор зад. лев.','GS7-2915010','',KY('G16732','345135')),P('Рычаг ниж. пер. лев.','GS7-2909010','',AR('GEL-TC-2025','JTC2715')),P('Стойка стаб. пер.','GS7-2906070','',[A('Febi','48908')]),P('Подшипник ступицы пер.','GS7-3103010','',BR('VKBA7615','713679415'))]
+ }}}}
+}},
+changan:{name:'Changan',country:'КНР',models:{
+ cs35:{name:'CS35 Plus',years:[2020,2021,2022,2023,2024,2025,2026],engines:{'1.4T':{name:'1.4T 156 л.с.',code:'4A91T',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','4A91-1012140AB','',MN('W67/1','OC984','F026407145')),P('Воздушный фильтр','1109100-V01','',MN('C26168','LX3438')),P('Фильтр салона','8107010-CA01','',MN('CU22013','LA500'))],
+  wipers:W2('600','5205100-CA01','400','5205200-CA01'),
+  belts:[P('Приводной ремень','L3007-1003011','ГРМ — цепь',BL('6PK1456','6PK1456'))],
+  sparks:SP('L3007-3707110','SILFR6A11','SK20PR-A11','YR6KPP332S'),
+  suspension:[P('Амортизатор пер. лев.','L3007-2905010','',KY('G16450','349082')),P('Амортизатор пер. прав.','L3007-2905020','',KY('G16451','349083')),P('Амортизатор зад. лев.','L3007-2915010','',KY('G16452','343490')),P('Амортизатор зад. прав.','L3007-2915020','',KY('G16453','343491')),P('Рычаг ниж. пер. лев.','L3007-2909010','',AR('CS-TC-8001','JTC2300')),P('Рычаг ниж. пер. прав.','L3007-2909020','',AR('CS-TC-8002','JTC2301')),P('Шаровая опора','L3007-2909070','Съёмная',AR('CS-BJ-14001','JBJ700')),P('Стойка стаб. пер.','L3007-2906070','',LK('44100 01','48400','JTS1150')),P('Подшипник ступицы пер.','L3007-3103010','',BR('VKBA7100','713678800')),P('Наконечник рул. тяги лев.','L3007-3401130','',[A('Moog','CS-ES-8001'),A('TRW','JTE8001')]),P('Наконечник рул. тяги прав.','L3007-3401140','',[A('Moog','CS-ES-8002'),A('TRW','JTE8002')])]
+ }}}},
+ cs55:{name:'CS55 Plus',years:[2020,2021,2022,2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 181 л.с.',code:'4B15B',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','4B15-1012140','',MN('W67/2','OC1049')),P('Воздушный фильтр','1109100-V05','',MN('C29004','LX2094')),P('Фильтр салона','8107010-EA01','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','5205100-EA01','430','5205200-EA01'),
+  belts:[P('Приводной ремень','4B15-1003011','ГРМ — цепь',BL('6PK1520','6PK1520'))],
+  sparks:SP('4B15-3707110','LZKAR6AP-11','SK20PR-A11'),
+  suspension:[P('Амортизатор пер. лев.','EA01-2905010','',KY('G16460','349090')),P('Амортизатор пер. прав.','EA01-2905020','',KY('G16461','349091')),P('Амортизатор зад. лев.','EA01-2915010','',KY('G16462','343500')),P('Рычаг ниж. пер. лев.','EA01-2909010','',AR('CS-TC-8010','JTC2310')),P('Стойка стаб. пер.','EA01-2906070','',LK('44105 01','48410')),P('Подшипник ступицы пер.','EA01-3103010','',BR('VKBA7105','713678810')),P('Наконечник рул. тяги лев.','EA01-3401130','',[A('Moog','CS-ES-8010'),A('TRW','JTE8010')]),P('Наконечник рул. тяги прав.','EA01-3401140','',[A('Moog','CS-ES-8011'),A('TRW','JTE8011')])]
+ }}}},
+ cs75:{name:'CS75 Plus',years:[2020,2021,2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 233 л.с.',code:'4B20M1 Blue Whale',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','4B20-1012140','Объём масла 5.5 л',MN('W719/30','OC615','F026407200')),P('Воздушный фильтр','1109100-CS75','',MN('C29004','LX2094')),P('Фильтр салона','8107010-CS75','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','5205100-CS75','450','5205200-CS75'),
+  belts:[P('Приводной ремень','4B20-1003011','ГРМ — цепь',BL('6PK1865','6PK1865'))],
+  sparks:SP('CS75-3707110','LZKAR6AP-11','SK20PR-A11','YR6KI332S'),
+  suspension:[P('Амортизатор пер. лев.','CS75-2905010','',KY('G16465','349095')),P('Амортизатор пер. прав.','CS75-2905020','',KY('G16466','349096')),P('Амортизатор зад. лев.','CS75-2915010','',KY('G16467','343505')),P('Амортизатор зад. прав.','CS75-2915020','',KY('G16468','343506')),P('Рычаг ниж. пер. лев.','CS75-2909010','',AR('CS-TC-8020','JTC2320')),P('Рычаг ниж. пер. прав.','CS75-2909020','',AR('CS-TC-8021','JTC2321')),P('Стойка стаб. пер.','CS75-2906070','',LK('44110 01','48415')),P('Подшипник ступицы пер.','CS75-3103010','',BR('VKBA7110','713678820')),P('Опора стойки пер.','CS75-2905051','',[A('Monroe','MK055'),A('Sachs','802 340')]),P('Наконечник рул. тяги лев.','CS75-3401130','',[A('Moog','CS-ES-8020'),A('TRW','JTE8020')]),P('Наконечник рул. тяги прав.','CS75-3401140','',[A('Moog','CS-ES-8021'),A('TRW','JTE8021')])]
+ }}}},
+ unit:{name:'UNI-T',years:[2021,2022,2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 197 л.с.',code:'4B15A1 Blue Whale',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','4B15-1012140','',MN('W67/2','OC1049')),P('Воздушный фильтр','UNIT-1109100','',MN('C29004','LX2094')),P('Фильтр салона','UNIT-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','UNIT-5205100','430','UNIT-5205200'),
+  belts:[P('Приводной ремень','4B15-1003011','ГРМ — цепь',BL('6PK1520','6PK1520'))],
+  sparks:SP('UNIT-3707110','LZKAR6AP-11','SK20PR-A11'),
+  suspension:[P('Амортизатор пер. лев.','UNIT-2905010','',KY('G16468','349097')),P('Амортизатор пер. прав.','UNIT-2905020','',KY('G16469','349098')),P('Амортизатор зад. лев.','UNIT-2915010','',KY('G16470','343507')),P('Рычаг ниж. пер. лев.','UNIT-2909010','',AR('CS-TC-8025','JTC2325')),P('Стойка стаб. пер.','UNIT-2906070','',LK('44112 01','48417')),P('Подшипник ступицы пер.','UNIT-3103010','',BR('VKBA7112','713678822')),P('Наконечник рул. тяги','UNIT-3401130','',[A('Moog','CS-ES-8025'),A('TRW','JTE8025')])]
+ }}}},
+ univ:{name:'UNI-V',years:[2022,2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 197 л.с.',code:'4B15A1 Blue Whale',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','4B15-1012140','Тот же двигатель что UNI-T',MN('W67/2','OC1049')),P('Воздушный фильтр','UNIV-1109100','',MN('C29004','LX2094')),P('Фильтр салона','UNIV-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('620','UNIV-5205100','380','UNIV-5205200'),
+  belts:[P('Приводной ремень','4B15-1003011','ГРМ — цепь',BL('6PK1520','6PK1520'))],
+  sparks:SP('UNIV-3707110','LZKAR6AP-11','SK20PR-A11'),
+  suspension:[P('Амортизатор пер. лев.','UNIV-2905010','',KY('G16471','349098')),P('Амортизатор зад. лев.','UNIV-2915010','',KY('G16473','343508')),P('Рычаг ниж. пер. лев.','UNIV-2909010','',AR('CS-TC-8026','JTC2326')),P('Стойка стаб. пер.','UNIV-2906070','',LK('44113 01','48418')),P('Подшипник ступицы пер.','UNIV-3103010','',BR('VKBA7113','713678823'))]
+ }}}},
+ unik:{name:'UNI-K',years:[2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 233 л.с.',code:'4B20M1 Blue Whale',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','4B20-1012140','Тот же двигатель что CS75 Plus',MN('W719/30','OC615')),P('Воздушный фильтр','UNIK-1109100','',MN('C29004','LX2094')),P('Фильтр салона','UNIK-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','UNIK-5205100','450','UNIK-5205200'),
+  belts:[P('Приводной ремень','4B20-1003011','ГРМ — цепь',BL('6PK1865','6PK1865'))],
+  sparks:SP('UNIK-3707110','LZKAR6AP-11','SK20PR-A11'),
+  suspension:[P('Амортизатор пер. лев.','UNIK-2905010','',KY('G16472','349099')),P('Амортизатор зад. лев.','UNIK-2915010','',KY('G16474','343509')),P('Рычаг ниж. пер. лев.','UNIK-2909010','',AR('CS-TC-8030','JTC2330')),P('Стойка стаб. пер.','UNIK-2906070','',LK('44115 01','48420')),P('Подшипник ступицы пер.','UNIK-3103010','',BR('VKBA7115','713678825'))]
+ }}}},
+ lamore:{name:'Lamore',years:[2024,2025,2026],engines:{'EV':{name:'Электро 313 л.с.',code:'Changan-EV-LAM',type:'Электродвигатель',parts:{
+  filters:EVF('LAM-8107010'),
+  wipers:W2('650','LAM-5205100','430','LAM-5205200'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','LAM-2905010','',KY('G16680','339860')),P('Амортизатор пер. прав.','LAM-2905020','',KY('G16681','339861')),P('Амортизатор зад. лев.','LAM-2915010','Многорычажная подвеска',KY('G16682','345110')),P('Рычаг ниж. пер. лев.','LAM-2909010','',AR('CA-TC-8200','JTC2450')),P('Стойка стаб. пер.','LAM-2906070','',[A('Febi','48850'),A('Lemförder','44350 01')]),P('Подшипник ступицы пер.','LAM-3103010','',BR('VKBA7450','713679350'))]
+ }}}},
+ oshan6:{name:'Oshan Z6',years:[2023,2024,2025,2026],engines:{
+  'PHEV':{name:'1.5T + EM 330 л.с. (PHEV)',code:'4B15A1 + EM',type:'PHEV',parts:{
+   filters:[P('Масляный фильтр (ДВС)','4B15-1012140','PHEV — интервал по данным дилера',MN('W67/2','OC1049')),P('Воздушный фильтр','OZ6-1109100','',MN('C29004','LX2094')),P('Фильтр салона','OZ6-8107010','',MN('CUK22013','LAK559'))],
+   wipers:W2('650','OZ6-5205100','430','OZ6-5205200'),
+   belts:[P('Приводной ремень ДВС','4B15-1003011','ГРМ — цепь; электромотор ремней не требует',BL('6PK1520','6PK1520'))],
+   sparks:SP('OZ6-3707110','LZKAR6AP-11','SK20PR-A11'),
+   suspension:[P('Амортизатор пер. лев.','OZ6-2905010','',KY('G16478','349102')),P('Амортизатор зад. лев.','OZ6-2915010','',KY('G16480','343511')),P('Рычаг ниж. пер. лев.','OZ6-2909010','',AR('CA-TC-8150','JTC2400')),P('Стойка стаб. пер.','OZ6-2906070','',LK('44120 01','48425')),P('Подшипник ступицы пер.','OZ6-3103010','',BR('VKBA7120','713678830'))]
+  }},
+  'EV':{name:'Электро 268 л.с.',code:'Changan-EV-Z6',type:'Электродвигатель',parts:{
+   filters:EVF('OZ6-8107010-EV'),
+   wipers:W2('650','OZ6EV-5205100','430','OZ6EV-5205200'),
+   belts:NB,sparks:NS,
+   suspension:[P('Амортизатор пер. лев.','OZ6-EV-2905010','',KY('G16479','349103')),P('Амортизатор зад. лев.','OZ6-EV-2915010','',KY('G16481','345112')),P('Рычаг ниж. пер. лев.','OZ6-EV-2909010','',AR('CA-TC-8152','JTC2402')),P('Подшипник ступицы пер.','OZ6-EV-3103010','',BR('VKBA7122','713678832'))]
+  }}
+ }}
+}},
+
+tank:{name:'Tank',country:'КНР (Great Wall Motors)',models:{
+ t300:{name:'300',years:[2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 227 л.с.',code:'GW4C20D',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1017100XGW08A','Рамный — рекомендуем каждые 5 000 км',MN('W7015','OC617','F026407195')),P('Воздушный фильтр','1109010XGW08B','Чаще при бездорожье',MN('C27034','LX2094')),P('Фильтр салона','8104200XGW08A','',MN('CUK27034','LAK466')),P('Фильтр масла раздат. коробки','2402100XGW08A','Замена 40 000 км',[])],
+  wipers:W2('600','5205100XGW08A','400','5205200XGW08A'),
+  belts:[P('Приводной ремень','1003001XGW08A','ГРМ — цепь',BL('6PK1865','6PK1865'))],
+  sparks:SP('LR7DHE-11','ILKAR7L11','IKH20TT','FR7KI332S'),
+  suspension:[P('Амортизатор пер. лев.','2905100XGW08A','Двухрычажная подвеска',KY('G16560','349130','24-280010')),P('Амортизатор пер. прав.','2905200XGW08A','',KY('G16561','349131')),P('Амортизатор зад. лев.','2915100XGW08A','',KY('G16562','344010')),P('Амортизатор зад. прав.','2915200XGW08A','',KY('G16563','344011')),P('Рычаг ниж. пер. лев.','2909110XGW08A','',AR('GW-TC-8001','JTC2600')),P('Рычаг ниж. пер. прав.','2909210XGW08A','',AR('GW-TC-8002','JTC2601')),P('Рычаг верх. пер. лев.','2909310XGW08A','Двухрычажная схема',AR('GW-TC-8005','JTC2605')),P('Рычаг верх. пер. прав.','2909410XGW08A','',AR('GW-TC-8006','JTC2606')),P('Шаровая нижняя','2909070XGW08A','Съёмная',AR('GW-BJ-14001','JBJ800')),P('Шаровая верхняя','2909080XGW08A','Съёмная',AR('GW-BJ-14002','JBJ801')),P('Стойка стаб. пер. лев.','2906070XGW08A','',LK('44200 01','48700','JTS1300')),P('Стойка стаб. пер. прав.','2906080XGW08A','',LK('44201 01','48701')),P('Подшипник ступицы пер.','3103100XGW08A','С датчиком ABS',BR('VKBA7500','713679200')),P('Подшипник ступицы зад.','3103200XGW08A','',BR('VKBA7502','713679220')),P('Наконечник рул. тяги лев.','3401130XGW08A','',[A('Moog','GW-ES-8001'),A('TRW','JTE9001')]),P('Наконечник рул. тяги прав.','3401140XGW08A','',[A('Moog','GW-ES-8002'),A('TRW','JTE9002')])]
+ }}}},
+ t400:{name:'400',years:[2023,2024,2025,2026],engines:{'Hi4T':{name:'2.0T + EM Hi4-T (Hybrid)',code:'GW4C20D + EM',type:'Гибрид (Hi4-T)',parts:{
+  filters:[P('Масляный фильтр','1017100XGW10A','Гибрид — интервал у дилера',MN('W7015','OC617')),P('Воздушный фильтр','1109010XGW10B','',MN('C27034','LX2094')),P('Фильтр салона','8104200XGW10A','',MN('CUK27034','LAK466'))],
+  wipers:W2('650','5205100XGW10A','450','5205200XGW10A'),
+  belts:[P('Приводной ремень ДВС','1003001XGW10A','ГРМ — цепь',BL('6PK1865','6PK1865'))],
+  sparks:SP('LR7DHE-11','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','2905100XGW10A','Пневмостойка — опция',KY('G16580','349150')),P('Амортизатор пер. прав.','2905200XGW10A','',KY('G16581','349151')),P('Амортизатор зад. лев.','2915100XGW10A','',KY('G16582','344030')),P('Рычаг ниж. пер. лев.','2909110XGW10A','',AR('GW-TC-8010','JTC2610')),P('Рычаг верх. пер. лев.','2909310XGW10A','',AR('GW-TC-8015','JTC2615')),P('Шаровая нижняя','2909070XGW10A','',AR('GW-BJ-14010','JBJ810')),P('Стойка стаб. пер.','2906070XGW10A','',LK('44210 01','48710')),P('Подшипник ступицы пер.','3103100XGW10A','',BR('VKBA7510','713679210')),P('Наконечник рул. тяги','3401130XGW10A','',[A('Moog','GW-ES-8010'),A('TRW','JTE9010')])]
+ }}}},
+ t500:{name:'500',years:[2022,2023,2024,2025,2026],engines:{'3.0V6T':{name:'3.0V6T 354 л.с. + 48V',code:'GW4V6TM',type:'Бензин / Турбо + 48V MHEV',parts:{
+  filters:[P('Масляный фильтр','1017100XGW05A','Объём масла 7.0 л',[A('Mann','HU7032Z'),A('Mahle','OC718'),A('Bosch','F026407218')]),P('Воздушный фильтр','1109010XGW05B','',[A('Mann','C33226'),A('Mahle','LX3501')]),P('Фильтр салона','8104200XGW05A','',[A('Mann','CUK33226'),A('Mahle','LAK605')])],
+  wipers:W2('650','5205100XGW05A','450','5205200XGW05A'),
+  belts:[P('Приводной ремень V6','1003001XGW05A','ГРМ — двойная цепь',BL('6PK2075','6PK2075'))],
+  sparks:SP6('LR7DHE-11V6','ILKAR7L11'),
+  suspension:[P('Амортизатор пер. лев.','2905100XGW05A','Пневмостойка CDC опция',KY('G16590','349160')),P('Амортизатор пер. прав.','2905200XGW05A','',KY('G16591','349161')),P('Амортизатор зад. лев.','2915100XGW05A','',KY('G16592','344040')),P('Рычаг ниж. пер. лев.','2909110XGW05A','',AR('GW-TC-8020','JTC2620')),P('Рычаг верх. пер. лев.','2909310XGW05A','',AR('GW-TC-8025','JTC2625')),P('Шаровая нижняя','2909070XGW05A','Съёмная',AR('GW-BJ-14020','JBJ820')),P('Стойка стаб. пер.','2906070XGW05A','',LK('44220 01','48720')),P('Подшипник ступицы пер.','3103100XGW05A','',BR('VKBA7520','713679230')),P('Подшипник ступицы зад.','3103200XGW05A','',BR('VKBA7522','713679240'))]
+ }}}},
+ t700:{name:'700',years:[2023,2024,2025,2026],engines:{'3.0V6T':{name:'3.0V6T 362 л.с.',code:'GW4V6TM-H',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1017100XGW07A','Объём масла 8.0 л',[A('Mann','HU7032Z'),A('Mahle','OC718')]),P('Воздушный фильтр','1109010XGW07B','',[A('Mann','C33226'),A('Mahle','LX3501')]),P('Фильтр салона','8104200XGW07A','',[A('Mann','CUK33226'),A('Mahle','LAK605')]),P('Фильтр масла АКПП','2402100XGW07A','Замена 80 000 км',[A('Mann','H46WD10'),A('UFI','26.045.00')])],
+  wipers:W2('700','5205100XGW07A','500','5205200XGW07A'),
+  belts:[P('Приводной ремень V6','1003001XGW07A','ГРМ — двойная цепь',BL('6PK2075','6PK2075'))],
+  sparks:SP6('LR7DHE-11V6','ILKAR7L11'),
+  suspension:[P('Амортизатор пер. лев.','2905100XGW07A','Пневматика CDC (стандарт)',KY('G16600','349170')),P('Амортизатор пер. прав.','2905200XGW07A','',KY('G16601','349171')),P('Амортизатор зад. лев.','2915100XGW07A','',KY('G16602','344050')),P('Рычаг ниж. пер. лев.','2909110XGW07A','',AR('GW-TC-8030','JTC2630')),P('Рычаг верх. пер. лев.','2909310XGW07A','',AR('GW-TC-8035','JTC2635')),P('Шаровая нижняя','2909070XGW07A','',AR('GW-BJ-14030','JBJ830')),P('Стойка стаб. пер.','2906070XGW07A','',LK('44230 01','48730')),P('Подшипник ступицы пер.','3103100XGW07A','',BR('VKBA7530','713679250'))]
+ }}}}
+}},
+byd:{name:'BYD',country:'КНР',models:{
+ atto3:{name:'Atto 3',years:[2022,2023,2024,2025,2026],engines:{'EV':{name:'Электро 204 л.с.',code:'BYD-EV',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-AT01'),
+  wipers:W2('600','5205100-AT01','400','5205200-AT01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-AT01','',KY('G16530','339800')),P('Амортизатор пер. прав.','2905200-AT01','',KY('G16531','339801')),P('Амортизатор зад. лев.','2915100-AT01','',KY('G16532','345080')),P('Амортизатор зад. прав.','2915200-AT01','',KY('G16533','345081')),P('Рычаг ниж. пер. лев.','2909110-AT01','',AR('BY-TC-8001','JTC2400')),P('Рычаг ниж. пер. прав.','2909210-AT01','',AR('BY-TC-8002','JTC2401')),P('Стойка стаб. пер. лев.','2906070-AT01','',[A('Febi','48500'),A('Lemförder','44200 01')]),P('Стойка стаб. пер. прав.','2906080-AT01','',[A('Febi','48501')]),P('Подшипник ступицы пер.','3103010-AT01','',BR('VKBA7200','713679000')),P('Подшипник ступицы зад.','3103020-AT01','',BR('VKBA7202','713679002')),P('Наконечник рул. тяги лев.','3401130-AT01','',[A('Moog','BY-ES-8001'),A('TRW','JTE9501')]),P('Наконечник рул. тяги прав.','3401140-AT01','',[A('Moog','BY-ES-8002'),A('TRW','JTE9502')])]
+ }}}},
+ hanev:{name:'Han EV',years:[2022,2023,2024,2025,2026],engines:{'EV':{name:'Электро 286 / 517 л.с.',code:'BYD-EV-HAN',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-HAN01'),
+  wipers:W2('650','5205100-HAN01','450','5205200-HAN01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-HAN01','',KY('G16610','339820')),P('Амортизатор пер. прав.','2905200-HAN01','',KY('G16611','339821')),P('Амортизатор зад. лев.','2915100-HAN01','Многорычажная задняя подвеска',KY('G16612','345090')),P('Амортизатор зад. прав.','2915200-HAN01','',KY('G16613','345091')),P('Рычаг ниж. пер. лев.','2909110-HAN01','',AR('BY-TC-8010','JTC2410')),P('Рычаг ниж. пер. прав.','2909210-HAN01','',AR('BY-TC-8011','JTC2411')),P('Стойка стаб. пер.','2906070-HAN01','',[A('Lemförder','44210 01'),A('Febi','48510')]),P('Подшипник ступицы пер.','3103010-HAN01','',BR('VKBA7210','713679010')),P('Подшипник ступицы зад.','3103020-HAN01','',BR('VKBA7212','713679012')),P('Наконечник рул. тяги лев.','3401130-HAN01','',[A('Moog','BY-ES-8010'),A('TRW','JTE9510')]),P('Наконечник рул. тяги прав.','3401140-HAN01','',[A('Moog','BY-ES-8011'),A('TRW','JTE9511')])]
+ }}}},
+ handmi:{name:'Han DM-i',years:[2023,2024,2025,2026],engines:{'PHEV':{name:'1.5T + EM 244 л.с. (DM-i PHEV)',code:'BYD-1.5T-DMI + EM',type:'PHEV (DM-i)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','8108010-HD01','DM-i — интервал по дилеру',MN('W67/2','OC1049')),P('Воздушный фильтр','8108030-HD01','',MN('C26168','LX3438')),P('Фильтр салона','8108070-HD01','',MN('CU22013','LA500'))],
+  wipers:W2('650','HD-5205100','450','HD-5205200'),
+  belts:[P('Ремень ДВС','HD-1003001','ДВС-генератор; цепной ГРМ',BL('6PK1456','6PK1456'))],
+  sparks:[P('Свечи (4 шт.)','HD-3707110','По регламенту дилера',[A('NGK','LZKAR6AP-11'),A('Denso','IKH20')])],
+  suspension:[P('Амортизатор пер. лев.','2905100-HD01','',KY('G16614','339823')),P('Амортизатор пер. прав.','2905200-HD01','',KY('G16615','339824')),P('Амортизатор зад. лев.','2915100-HD01','',KY('G16616','345092')),P('Рычаг ниж. пер. лев.','2909110-HD01','',AR('BY-TC-8012','JTC2412')),P('Стойка стаб. пер.','2906070-HD01','',[A('Febi','48512')]),P('Подшипник ступицы пер.','3103010-HD01','',BR('VKBA7214','713679014'))]
+ }}}},
+ tang:{name:'Tang EV',years:[2022,2023,2024,2025,2026],engines:{'EV':{name:'Электро 360 / 476 л.с.',code:'BYD-EV-TANG',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-TANG01'),
+  wipers:W2('700','5205100-TANG01','500','5205200-TANG01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-TANG01','7-местный SUV',KY('G16630','339850','22-280200')),P('Амортизатор пер. прав.','2905200-TANG01','',KY('G16631','339851')),P('Амортизатор зад. лев.','2915100-TANG01','',KY('G16632','345105')),P('Амортизатор зад. прав.','2915200-TANG01','',KY('G16633','345106')),P('Рычаг ниж. пер. лев.','2909110-TANG01','',AR('BY-TC-8040','JTC2430')),P('Рычаг ниж. пер. прав.','2909210-TANG01','',AR('BY-TC-8041','JTC2431')),P('Стойка стаб. пер.','2906070-TANG01','',[A('Febi','48530'),A('Lemförder','44212 01')]),P('Подшипник ступицы пер.','3103010-TANG01','',BR('VKBA7240','713679040')),P('Наконечник рул. тяги лев.','3401130-TANG01','',[A('Moog','BY-ES-8040'),A('TRW','JTE9540')]),P('Наконечник рул. тяги прав.','3401140-TANG01','',[A('Moog','BY-ES-8041'),A('TRW','JTE9541')])]
+ }}}},
+ seal:{name:'Seal (EV)',years:[2023,2024,2025,2026],engines:{'EV':{name:'Электро 204 / 312 л.с.',code:'BYD-EV-SEAL',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-SEAL01'),
+  wipers:W2('650','5205100-SEAL01','400','5205200-SEAL01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-SEAL01','',KY('G16615','339825')),P('Амортизатор пер. прав.','2905200-SEAL01','',KY('G16616','339826')),P('Амортизатор зад. лев.','2915100-SEAL01','',KY('G16617','345093')),P('Рычаг ниж. пер. лев.','2909110-SEAL01','',AR('BY-TC-8015','JTC2415')),P('Рычаг ниж. пер. прав.','2909210-SEAL01','',AR('BY-TC-8016','JTC2416')),P('Стойка стаб. пер.','2906070-SEAL01','',[A('Febi','48515')]),P('Подшипник ступицы пер.','3103010-SEAL01','',BR('VKBA7215','713679015')),P('Наконечник рул. тяги','3401130-SEAL01','',[A('Moog','BY-ES-8015'),A('TRW','JTE9515')])]
+ }}}},
+ sealion6:{name:'Sealion 6 DM-i',years:[2024,2025,2026],engines:{'PHEV':{name:'1.5L + EM 236 л.с. (DM-i PHEV)',code:'BYD-1.5L-DMI + EM',type:'PHEV (DM-i)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','8108010-SL601','PHEV — интервал до 20 000 км',MN('W67/2','OC1049')),P('Воздушный фильтр','8108030-SL601','',MN('C26168','LX3438')),P('Фильтр салона','8108070-SL601','',MN('CU22013','LA500'))],
+  wipers:W2('650','SL6-5205100','430','SL6-5205200'),
+  belts:[P('Ремень ДВС','SL6-1003001','ДВС работает как генератор; цепной ГРМ',BL('6PK1456','6PK1456'))],
+  sparks:[P('Свечи (4 шт.)','SL6-3707110','По регламенту дилера',[A('NGK','LZKAR6AP-11'),A('Denso','IKH20')])],
+  suspension:[P('Амортизатор пер. лев.','2905100-SL601','',KY('G16635','339855')),P('Амортизатор пер. прав.','2905200-SL601','',KY('G16636','339856')),P('Амортизатор зад. лев.','2915100-SL601','',KY('G16637','345107')),P('Амортизатор зад. прав.','2915200-SL601','',KY('G16638','345108')),P('Рычаг ниж. пер. лев.','2909110-SL601','',AR('BY-TC-8045','JTC2435')),P('Рычаг ниж. пер. прав.','2909210-SL601','',AR('BY-TC-8046','JTC2436')),P('Стойка стаб. пер.','2906070-SL601','',[A('Febi','48535')]),P('Подшипник ступицы пер.','3103010-SL601','',BR('VKBA7245','713679045')),P('Наконечник рул. тяги лев.','3401130-SL601','',[A('Moog','BY-ES-8045'),A('TRW','JTE9545')]),P('Наконечник рул. тяги прав.','3401140-SL601','',[A('Moog','BY-ES-8046'),A('TRW','JTE9546')])]
+ }}}},
+ songev:{name:'Song Plus EV',years:[2022,2023,2024,2025,2026],engines:{'EV':{name:'Электро 218 л.с.',code:'BYD-EV-SP',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-SP01'),
+  wipers:W2('600','5205100-SP01','380','5205200-SP01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-SP01','',KY('G16618','339828')),P('Амортизатор пер. прав.','2905200-SP01','',KY('G16619','339829')),P('Амортизатор зад. лев.','2915100-SP01','',KY('G16620','345095')),P('Рычаг ниж. пер. лев.','2909110-SP01','',AR('BY-TC-8020','JTC2420')),P('Подшипник ступицы пер.','3103010-SP01','',BR('VKBA7220','713679020')),P('Наконечник рул. тяги','3401130-SP01','',[A('Moog','BY-ES-8020'),A('TRW','JTE9520')])]
+ }}}},
+ songdmi:{name:'Song Plus DM-i',years:[2022,2023,2024,2025,2026],engines:{'PHEV':{name:'1.5L + EM 197 л.с. (DM-i PHEV)',code:'BYD-1.5L-DMI + EM',type:'PHEV (DM-i)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','8108010-SPD01','DM-i — увеличенный интервал',MN('W67/1','OC984')),P('Воздушный фильтр','8108030-SPD01','',MN('C26168','LX3438')),P('Фильтр салона','8108070-SPD01','',MN('CU22013','LA500'))],
+  wipers:W2('600','SPD-5205100','380','SPD-5205200'),
+  belts:[P('Ремень ДВС','SPD-1003001','ДВС-генератор; цепной ГРМ',BL('6PK1456','6PK1456'))],
+  sparks:[P('Свечи (4 шт.)','SPD-3707110','По регламенту дилера',[A('NGK','LZKAR6AP-11'),A('Denso','IKH20')])],
+  suspension:[P('Амортизатор пер. лев.','2905100-SPD01','',KY('G16641','339832')),P('Амортизатор пер. прав.','2905200-SPD01','',KY('G16642','339833')),P('Амортизатор зад. лев.','2915100-SPD01','',KY('G16643','345098')),P('Рычаг ниж. пер. лев.','2909110-SPD01','',AR('BY-TC-8022','JTC2422')),P('Стойка стаб. пер.','2906070-SPD01','',[A('Febi','48522')]),P('Подшипник ступицы пер.','3103010-SPD01','',BR('VKBA7222','713679022')),P('Наконечник рул. тяги','3401130-SPD01','',[A('Moog','BY-ES-8022'),A('TRW','JTE9522')])]
+ }}}},
+ dolphin:{name:'Dolphin (EV)',years:[2023,2024,2025,2026],engines:{'EV':{name:'Электро 95 / 130 л.с.',code:'BYD-EV-DOL',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-DOL01'),
+  wipers:W2('550','5205100-DOL01','380','5205200-DOL01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-DOL01','',KY('G16622','339832')),P('Амортизатор пер. прав.','2905200-DOL01','',KY('G16623','339833')),P('Амортизатор зад. лев.','2915100-DOL01','',KY('G16624','345097')),P('Рычаг ниж. пер. лев.','2909110-DOL01','',AR('BY-TC-8025','JTC2425')),P('Стойка стаб. пер.','2906070-DOL01','',[A('Febi','48525')]),P('Подшипник ступицы пер.','3103010-DOL01','',BR('VKBA7225','713679025'))]
+ }}}},
+ seagull:{name:'Seagull (EV)',years:[2024,2025,2026],engines:{'EV':{name:'Электро 55 / 68 л.с.',code:'BYD-EV-SEA',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-SEA01'),
+  wipers:W2('500','5205100-SEA01','350','5205200-SEA01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-SEA01','',KY('G16625','339835')),P('Амортизатор зад. лев.','2915100-SEA01','',KY('G16627','345099')),P('Рычаг ниж. пер. лев.','2909110-SEA01','',AR('BY-TC-8030','JTC2440')),P('Подшипник ступицы пер.','3103010-SEA01','',BR('VKBA7230','713679030'))]
+ }}}},
+ yuan:{name:'Yuan Plus (Atto 2)',years:[2023,2024,2025,2026],engines:{'EV':{name:'Электро 150 / 204 л.с.',code:'BYD-EV-YP',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-YP01'),
+  wipers:W2('600','5205100-YP01','380','5205200-YP01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-YP01','',KY('G16628','339848')),P('Амортизатор зад. лев.','2915100-YP01','',KY('G16629','345098')),P('Рычаг ниж. пер. лев.','2909110-YP01','',AR('BY-TC-8035','JTC2428')),P('Подшипник ступицы пер.','3103010-YP01','',BR('VKBA7228','713679028')),P('Наконечник рул. тяги','3401130-YP01','',[A('Moog','BY-ES-8028'),A('TRW','JTE9528')])]
+ }}}},
+ yuanup:{name:'Yuan Up',years:[2024,2025,2026],engines:{'EV':{name:'Электро 116 л.с.',code:'BYD-EV-YU',type:'Электродвигатель',parts:{
+  filters:EVF('8108070-YU01'),
+  wipers:W2('550','5205100-YU01','380','5205200-YU01'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','2905100-YU01','Компактный EV-кроссовер',KY('G16645','339865')),P('Амортизатор пер. прав.','2905200-YU01','',KY('G16646','339866')),P('Амортизатор зад. лев.','2915100-YU01','',KY('G16647','345115')),P('Рычаг ниж. пер. лев.','2909110-YU01','',AR('BY-TC-8050','JTC2445')),P('Рычаг ниж. пер. прав.','2909210-YU01','',AR('BY-TC-8051','JTC2446')),P('Стойка стаб. пер.','2906070-YU01','',[A('Febi','48540')]),P('Подшипник ступицы пер.','3103010-YU01','',BR('VKBA7250','713679050')),P('Наконечник рул. тяги','3401130-YU01','',[A('Moog','BY-ES-8050'),A('TRW','JTE9550')])]
+ }}}},
+ dest05:{name:'Destroyer 05',years:[2023,2024,2025,2026],engines:{'PHEV':{name:'1.5L + EM 197 л.с. (DM-i седан)',code:'BYD-1.5L-DMI + EM',type:'PHEV (DM-i)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','8108010-D05','DM-i седан',MN('W67/1','OC984')),P('Воздушный фильтр','8108030-D05','',MN('C26168','LX3438')),P('Фильтр салона','8108070-D05','',MN('CU22013','LA500'))],
+  wipers:W2('600','D05-5205100','450','D05-5205200'),
+  belts:[P('Ремень ДВС','D05-1003001','ДВС-генератор',BL('6PK1456','6PK1456'))],
+  sparks:[P('Свечи (4 шт.)','D05-3707110','По регламенту дилера',[A('NGK','LZKAR6AP-11'),A('Denso','IKH20')])],
+  suspension:[P('Амортизатор пер. лев.','2905100-D05','Седан; многорычажная задняя',KY('G16650','339870')),P('Амортизатор пер. прав.','2905200-D05','',KY('G16651','339871')),P('Амортизатор зад. лев.','2915100-D05','',KY('G16652','345118')),P('Рычаг ниж. пер. лев.','2909110-D05','',AR('BY-TC-8055','JTC2455')),P('Стойка стаб. пер.','2906070-D05','',[A('Febi','48545')]),P('Подшипник ступицы пер.','3103010-D05','',BR('VKBA7255','713679055')),P('Наконечник рул. тяги','3401130-D05','',[A('Moog','BY-ES-8055'),A('TRW','JTE9555')])]
+ }}}}
+}},
+
+jac:{name:'JAC',country:'КНР',models:{
+ js4:{name:'JS4',years:[2022,2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 156 л.с.',code:'HFC4GA3',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1017100FA01-000','',MN('W67/1','OC984')),P('Воздушный фильтр','1109010FA01-000','',MN('C26168','LX3438')),P('Фильтр салона','8104200FA01-000','',MN('CU22013','LA500'))],
+  wipers:W2('600','5205100FA01-000','400','5205200FA01-000'),
+  belts:[P('Приводной ремень','HFC4GA3-1003001','ГРМ — цепь',BL('6PK1520','6PK1520'))],
+  sparks:SP('HFC4GA3-3707110','LZKAR6AP-11','SK20PR-A11'),
+  suspension:[P('Амортизатор пер. лев.','2905100FA01-000','',KY('G16540','349110')),P('Амортизатор пер. прав.','2905200FA01-000','',KY('G16541','349111')),P('Амортизатор зад. лев.','2915100FA01-000','',KY('G16542','343510')),P('Рычаг ниж. пер. лев.','2909110FA01-000','',AR('JC-TC-8001','JTC2500')),P('Стойка стаб. пер.','2906070FA01-000','',[A('Febi','48600'),A('TRW','JTS1200')]),P('Подшипник ступицы пер.','3103010FA01-000','',BR('VKBA7300','713679100')),P('Наконечник рул. тяги','3401130FA01-000','',[A('Moog','JC-ES-8001'),A('TRW','JTE7501')])]
+ }}}},
+ js6:{name:'JS6',years:[2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 204 л.с.',code:'HFC4GB',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','HFC4GB-1012140','',MN('W719/30','OC616','F026407195')),P('Воздушный фильтр','HFC4GB-1109111','',MN('C29004','LX2094')),P('Фильтр салона','JS6-8104200','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','JS6-5205100','450','JS6-5205200'),
+  belts:[P('Приводной ремень','HFC4GB-1003001','ГРМ — цепь',BL('6PK1865','6PK1865'))],
+  sparks:SP('HFC4GB-3707110','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','JS6-2905010','',KY('G16545','349115')),P('Амортизатор пер. прав.','JS6-2905020','',KY('G16546','349116')),P('Амортизатор зад. лев.','JS6-2915010','',KY('G16547','343515')),P('Рычаг ниж. пер. лев.','JS6-2909010','',AR('JC-TC-8005','JTC2505')),P('Стойка стаб. пер.','JS6-2906070','',[A('Febi','48605')]),P('Подшипник ступицы пер.','JS6-3103010','',BR('VKBA7305','713679105')),P('Наконечник рул. тяги','JS6-3401130','',[A('Moog','JC-ES-8005'),A('TRW','JTE7505')])]
+ }}}},
+ js3:{name:'JS3',years:[2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 147 л.с.',code:'HFC4GA3',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','1017100FA01-000','Тот же двигатель что JS4',MN('W67/1','OC984')),P('Воздушный фильтр','JS3-1109010','',MN('C26168','LX3438')),P('Фильтр салона','JS3-8104200','',MN('CU22013','LA500'))],
+  wipers:W2('600','JS3-5205100','380','JS3-5205200'),
+  belts:[P('Приводной ремень','HFC4GA3-1003001','ГРМ — цепь',BL('6PK1520','6PK1520'))],
+  sparks:SP('HFC4GA3-3707110','LZKAR6AP-11','SK20PR-A11'),
+  suspension:[P('Амортизатор пер. лев.','JS3-2905010','',KY('G16537','349108')),P('Амортизатор зад. лев.','JS3-2915010','',KY('G16539','343512')),P('Рычаг ниж. пер.','JS3-2909010','',AR('JC-TC-8002','JTC2502')),P('Стойка стаб. пер.','JS3-2906070','',[A('Febi','48601')]),P('Подшипник ступицы пер.','JS3-3103010','',BR('VKBA7301','713679101'))]
+ }}}},
+ j7:{name:'J7',years:[2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 224 л.с.',code:'HFC4GB',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','HFC4GB-1012140','',MN('W719/30','OC616')),P('Воздушный фильтр','J7-1109111','',MN('C29004','LX2094')),P('Фильтр салона','J7-8104200','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','J7-5205100','400','J7-5205200'),
+  belts:[P('Приводной ремень','HFC4GB-1003001','ГРМ — цепь',BL('6PK1865','6PK1865'))],
+  sparks:SP('HFC4GB-3707110','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','J7-2905010','Седан; многорычажная задняя',KY('G16548','349118')),P('Амортизатор зад. лев.','J7-2915010','',KY('G16550','343518')),P('Рычаг ниж. пер.','J7-2909010','',AR('JC-TC-8010','JTC2510')),P('Стойка стаб. пер.','J7-2906070','',[A('Febi','48610')]),P('Подшипник ступицы пер.','J7-3103010','',BR('VKBA7310','713679110'))]
+ }}}}
+}},
+omoda:{name:'Omoda',country:'КНР (бренд Chery)',models:{
+ c5:{name:'C5',years:[2023,2024,2025,2026],engines:{'1.6T':{name:'1.6T 197 л.с.',code:'SQRF4J16',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','Тот же двигатель Tiggo 8 Pro',MN('W67/2','OC1049','F026407160')),P('Воздушный фильтр','C5-1109111','',MN('C29004','LX3438')),P('Фильтр салона','C5-8107010','',MN('CU22013','LA500'))],
+  wipers:W2('600','C5-5205010','400','C5-5205020'),
+  belts:[P('Приводной ремень','C5-1003001','ГРМ — цепь',BL('6PK1595','6PK1595'))],
+  sparks:SP('A11-3707110-1','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','C5-2905010','',KY('G16550','349120')),P('Амортизатор пер. прав.','C5-2905020','',KY('G16551','349121')),P('Амортизатор зад. лев.','C5-2915010','',KY('G16552','343520')),P('Рычаг ниж. пер. лев.','C5-2909010','',AR('CH-TC-8770','JTC2170')),P('Стойка стаб. пер.','C5-2906070','',LK('43930 01','44310')),P('Подшипник ступицы пер.','C5-3103010','',BR('VKBA6950','713678760')),P('Наконечник рул. тяги','C5-3401130','',[A('Moog','CH-ES-7170'),A('TRW','JTE7170')])]
+ }}}}
+}},
+exeed:{name:'Exeed',country:'КНР (премиум бренд Chery Group)',models:{
+ txl:{name:'TXL',years:[2021,2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 197 л.с.',code:'SQRF4J20',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','',MN('W67/2','OC1049','F026407160')),P('Воздушный фильтр','TXL-1109111','',MN('C29004','LX2094')),P('Фильтр салона','TXL-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','TXL-5205010','450','TXL-5205020'),
+  belts:[P('Приводной ремень','TXL-1003001','ГРМ — цепь',BL('6PK1595','6PK1595'))],
+  sparks:SP('A11-3707110-2','ILKAR7L11','IKH20TT','FR7KI332S'),
+  suspension:[P('Амортизатор пер. лев.','TXL-2905010','',KY('G8320','333870')),P('Амортизатор пер. прав.','TXL-2905020','',KY('G8321','333871')),P('Амортизатор зад. лев.','TXL-2915010','',KY('G8322','343485')),P('Рычаг ниж. пер. лев.','TXL-2909010','',AR('CH-TC-8750','JTC2145')),P('Рычаг ниж. пер. прав.','TXL-2909020','',AR('CH-TC-8751','JTC2146')),P('Шаровая опора','TXL-2909070','Уточнять по VIN',AR('CH-BJ-14010','JBJ585')),P('Стойка стаб. пер.','TXL-2906070','',LK('43940 01','44320')),P('Подшипник ступицы пер.','TXL-3103010','',BR('VKBA6955','713678755')),P('Опора стойки пер.','TXL-2905051','',[A('Monroe','MK050'),A('Sachs','802 335')]),P('Наконечник рул. тяги','TXL-3401130','',[A('Moog','CH-ES-7145'),A('TRW','JTE7145')])]
+ }}}},
+ lx:{name:'LX',years:[2022,2023,2024,2025,2026],engines:{
+  '1.5T':{name:'1.5T 167 л.с.',code:'SQRE4T15C',type:'Бензин / Турбо',parts:{
+   filters:[P('Масляный фильтр','SMD360935','Двигатель как Tiggo 4/7 Pro',MN('W67/1','OC984')),P('Воздушный фильтр','LX-1109111','',MN('C26168','LX3438')),P('Фильтр салона','LX-8107010','',MN('CU22013','LA500'))],
+   wipers:W2('600','LX-5205010','380','LX-5205020'),
+   belts:[P('Приводной ремень','LX-1003001-15','ГРМ — цепь',BL('6PK1456','6PK1456'))],
+   sparks:SP('A11-3707110','LZKAR6AP-11','IKH20'),
+   suspension:[P('Амортизатор пер. лев.','LX-2905010','',KY('G8348','333893')),P('Амортизатор зад. лев.','LX-2915010','',KY('G8350','343464')),P('Рычаг ниж. пер. лев.','LX-2909010','',AR('CH-TC-8712','JTC2108')),P('Стойка стаб. пер.','LX-2906070','',LK('43882 01','44287')),P('Подшипник ступицы пер.','LX-3103010','',BR('VKBA6937','713678697'))]
+  }},
+  '2.0T':{name:'2.0T 197 л.с.',code:'SQRF4J20',type:'Бензин / Турбо',parts:{
+   filters:[P('Масляный фильтр','SMD360935','',MN('W67/2','OC1049')),P('Воздушный фильтр','LX-1109111-20','',MN('C29004','LX2094')),P('Фильтр салона','LX-8107010-20','',MN('CUK22013','LAK559'))],
+   wipers:W2('650','LX-5205010-20','450','LX-5205020-20'),
+   belts:[P('Приводной ремень','LX-1003001-20','ГРМ — цепь',BL('6PK1595','6PK1595'))],
+   sparks:SP('A11-3707110-2','ILKAR7L11','IKH20TT'),
+   suspension:[P('Амортизатор пер. лев.','LX-2905010-20','',KY('G8352','333895')),P('Амортизатор зад. лев.','LX-2915010-20','',KY('G8353','343466')),P('Рычаг ниж. пер. лев.','LX-2909010-20','',AR('CH-TC-8752','JTC2147')),P('Стойка стаб. пер.','LX-2906070-20','',LK('43941 01','44321')),P('Подшипник ступицы пер.','LX-3103010-20','',BR('VKBA6956','713678756'))]
+  }}
+ }},
+ vx:{name:'VX',years:[2022,2023,2024,2025,2026],engines:{'2.0T':{name:'2.0T 254 л.с.',code:'SQRF4J20+',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360936','',MN('W67/2','OC1049')),P('Воздушный фильтр','EVX-1109111','',MN('C30130','LX2094')),P('Фильтр салона','EVX-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('700','EVX-5205010','500','EVX-5205020'),
+  belts:[P('Приводной ремень','EVX-1003001','ГРМ — цепь',BL('6PK1700','6PK1700'))],
+  sparks:SP('A11-3707110-3','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','EVX-2905010','Пневмостойка — опция',KY('G8330','333880')),P('Амортизатор пер. прав.','EVX-2905020','',KY('G8331','333881')),P('Амортизатор зад. лев.','EVX-2915010','',KY('G8332','343488')),P('Рычаг ниж. пер. лев.','EVX-2909010','',AR('CH-TC-8760','JTC2146')),P('Стойка стаб. пер.','EVX-2906070','',LK('43942 01','44322')),P('Подшипник ступицы пер.','EVX-3103010','',BR('VKBA6957','713678757'))]
+ }}}},
+ rx:{name:'RX',years:[2023,2024,2025,2026],engines:{'1.6T':{name:'1.6T 197 л.с.',code:'SQRF4J16',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','Двигатель как Omoda C5 / Tiggo 8',MN('W67/2','OC1049','F026407160')),P('Воздушный фильтр','ERX-1109111','',MN('C29004','LX3438')),P('Фильтр салона','ERX-8107010','',MN('CU22013','LA500'))],
+  wipers:W2('650','ERX-5205010','400','ERX-5205020'),
+  belts:[P('Приводной ремень','ERX-1003001','ГРМ — цепь',BL('6PK1595','6PK1595'))],
+  sparks:SP('A11-3707110-1','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','ERX-2905010','',KY('G8335','333885')),P('Амортизатор зад. лев.','ERX-2915010','',KY('G8336','343487')),P('Рычаг ниж. пер. лев.','ERX-2909010','',AR('CH-TC-8765','JTC2147')),P('Стойка стаб. пер.','ERX-2906070','',LK('43935 01','44315')),P('Подшипник ступицы пер.','ERX-3103010','',BR('VKBA6952','713678762'))]
+ }}}}
+}},
+kaiyi:{name:'Kaiyi',country:'КНР (бренд Chery Group)',models:{
+ x3pro:{name:'X3 Pro',years:[2023,2024,2025,2026],engines:{'1.5T':{name:'1.5T 147 л.с.',code:'SQRE4T15C',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','Двигатель SQRE4T15C как Tiggo 4 Pro',MN('W67/1','OC984','F026407145')),P('Воздушный фильтр','KX3-1109111','',MN('C26168','LX3438')),P('Фильтр салона','KX3-8107010','',MN('CU22013','LA500'))],
+  wipers:W2('580','KX3-5205010','380','KX3-5205020'),
+  belts:[P('Приводной ремень','KX3-1003001','ГРМ — цепь',BL('6PK1456','6PK1456'))],
+  sparks:SP('A11-3707110','LZKAR6AP-11','IKH20'),
+  suspension:[P('Амортизатор пер. лев.','KX3-2905010','',KY('G8340','333890')),P('Амортизатор пер. прав.','KX3-2905020','',KY('G8341','333891')),P('Амортизатор зад. лев.','KX3-2915010','',KY('G8342','343462')),P('Рычаг ниж. пер. лев.','KX3-2909010','Шаровая несъёмная',AR('CH-TC-8710','JTC2105')),P('Стойка стаб. пер.','KX3-2906070','',LK('43880 01','44285')),P('Подшипник ступицы пер.','KX3-3103010','',BR('VKBA6935','713678695')),P('Наконечник рул. тяги','KX3-3401130','',[A('Moog','CH-ES-7110'),A('TRW','JTE7110')])]
+ }}}},
+ x7:{name:'X7',years:[2023,2024,2025,2026],engines:{'1.6T':{name:'1.6T 197 л.с.',code:'SQRF4J16',type:'Бензин / Турбо',parts:{
+  filters:[P('Масляный фильтр','SMD360935','Двигатель как Omoda C5',MN('W67/2','OC1049')),P('Воздушный фильтр','KX7-1109111','',MN('C29004','LX3438')),P('Фильтр салона','KX7-8107010','',MN('CU22013','LA500'))],
+  wipers:W2('650','KX7-5205010','400','KX7-5205020'),
+  belts:[P('Приводной ремень','KX7-1003001','ГРМ — цепь',BL('6PK1595','6PK1595'))],
+  sparks:SP('A11-3707110-1','ILKAR7L11','IKH20TT'),
+  suspension:[P('Амортизатор пер. лев.','KX7-2905010','',KY('G8345','333895')),P('Амортизатор зад. лев.','KX7-2915010','',KY('G8346','343465')),P('Рычаг ниж. пер. лев.','KX7-2909010','',AR('CH-TC-8775','JTC2172')),P('Стойка стаб. пер.','KX7-2906070','',LK('43932 01','44312')),P('Подшипник ступицы пер.','KX7-3103010','',BR('VKBA6952','713678762'))]
+ }}}},
+ e5:{name:'E5 (EV)',years:[2024,2025,2026],engines:{'EV':{name:'Электро 150 л.с.',code:'KY-EV',type:'Электродвигатель',parts:{
+  filters:EVF('KE5-8107010'),
+  wipers:W2('550','KE5-5205010','380','KE5-5205020'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','KE5-2905010','',KY('G16570','339810')),P('Амортизатор зад. лев.','KE5-2915010','',KY('G16572','345070')),P('Рычаг ниж. пер. лев.','KE5-2909010','',AR('KY-TC-8001','JTC2502')),P('Подшипник ступицы пер.','KE5-3103010','',BR('VKBA7250','713679050'))]
+ }}}}
+}},
+deepal:{name:'Deepal',country:'КНР (бренд Changan DLTC)',models:{
+ s7:{name:'S7',years:[2023,2024,2025,2026],engines:{
+  'EREV':{name:'1.5L EREV + EM 316 л.с.',code:'4B15D + EM',type:'EREV (диапазонный)',parts:{
+   filters:[P('Масляный фильтр (ДВС)','S7-1012140','ДВС-генератор; увеличенный интервал',MN('W67/1','OC984')),P('Воздушный фильтр','S7-1109111','',MN('C26168','LX3438')),P('Фильтр салона','S7-8107010','',MN('CU22013','LA500'))],
+   wipers:W2('650','S7-5205010','430','S7-5205020'),
+   belts:[P('Ремень ДВС','S7-1003001','ДВС-генератор; цепной ГРМ',BL('6PK1456','6PK1456'))],
+   sparks:[P('Свечи (4 шт.)','S7-3707110','По регламенту дилера',[A('NGK','SILFR6A11'),A('Denso','SK20PR-A11')])],
+   suspension:[P('Амортизатор пер. лев.','S7-2905010','',KY('G16620','339840')),P('Амортизатор пер. прав.','S7-2905020','',KY('G16621','339841')),P('Амортизатор зад. лев.','S7-2915010','',KY('G16622','345095')),P('Амортизатор зад. прав.','S7-2915020','',KY('G16623','345096')),P('Рычаг ниж. пер. лев.','S7-2909010','',AR('CA-TC-8100','JTC2410')),P('Рычаг ниж. пер. прав.','S7-2909020','',AR('CA-TC-8101','JTC2411')),P('Стойка стаб. пер.','S7-2906070','',LK('44300 01','48800')),P('Подшипник ступицы пер.','S7-3103010','',BR('VKBA7400','713679300')),P('Опора стойки пер.','S7-2905051','',[A('Monroe','MK090'),A('Sachs','802 450')]),P('Наконечник рул. тяги','S7-3401130','',[A('Moog','CA-ES-8100'),A('TRW','JTE8100')])]
+  }},
+  'EV':{name:'Электро 318 л.с.',code:'Deepal-EV',type:'Электродвигатель',parts:{
+   filters:EVF('S7-8107010-EV'),
+   wipers:W2('650','S7EV-5205010','430','S7EV-5205020'),
+   belts:NB,sparks:NS,
+   suspension:[P('Амортизатор пер. лев.','S7-EV-2905010','',KY('G16624','339843')),P('Амортизатор зад. лев.','S7-EV-2915010','',KY('G16626','345098')),P('Рычаг ниж. пер. лев.','S7-EV-2909010','',AR('CA-TC-8105','JTC2412')),P('Подшипник ступицы пер.','S7-EV-3103010','',BR('VKBA7402','713679302'))]
+  }}
+ }},
+ l7:{name:'L7',years:[2023,2024,2025,2026],engines:{'EV':{name:'Электро 215 л.с.',code:'Deepal-EV-L7',type:'Электродвигатель',parts:{
+  filters:EVF('L7-8107010'),
+  wipers:W2('620','L7-5205010','450','L7-5205020'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','L7-2905010','',KY('G16625','339845')),P('Амортизатор пер. прав.','L7-2905020','',KY('G16626','339846')),P('Амортизатор зад. лев.','L7-2915010','Многорычажная задняя подвеска',KY('G16627','345100')),P('Рычаг ниж. пер. лев.','L7-2909010','',AR('CA-TC-8110','JTC2415')),P('Стойка стаб. пер.','L7-2906070','',[A('Febi','48810'),A('Lemförder','44305 01')]),P('Подшипник ступицы пер.','L7-3103010','',BR('VKBA7405','713679305')),P('Наконечник рул. тяги','L7-3401130','',[A('Moog','CA-ES-8110'),A('TRW','JTE8110')])]
+ }}}},
+ s5:{name:'S5',years:[2024,2025,2026],engines:{
+  'EV':{name:'Электро 160 л.с.',code:'Deepal-EV-S5',type:'Электродвигатель',parts:{
+   filters:EVF('S5-8107010-EV'),
+   wipers:W2('600','S5EV-5205010','380','S5EV-5205020'),
+   belts:NB,sparks:NS,
+   suspension:[P('Амортизатор пер. лев.','S5-EV-2905010','',KY('G16640','339858')),P('Амортизатор зад. лев.','S5-EV-2915010','',KY('G16642','345108')),P('Рычаг ниж. пер. лев.','S5-EV-2909010','',AR('CA-TC-8115','JTC2418')),P('Подшипник ступицы пер.','S5-EV-3103010','',BR('VKBA7408','713679308'))]
+  }},
+  'PHEV':{name:'1.5L + EM 330 л.с. (PHEV)',code:'4B15D + EM',type:'PHEV',parts:{
+   filters:[P('Масляный фильтр','S5-1012140','Интервал уточняйте у дилера',MN('W67/1','OC984')),P('Воздушный фильтр','S5-1109111','',MN('C26168','LX3438')),P('Фильтр салона','S5-8107010','',MN('CU22013','LA500'))],
+   wipers:W2('600','S5-5205010','380','S5-5205020'),
+   belts:[P('Ремень ДВС','S5-1003001','ДВС-генератор',BL('6PK1456','6PK1456'))],
+   sparks:[P('Свечи (4 шт.)','S5-3707110','По регламенту дилера',[A('NGK','SILFR6A11'),A('Denso','SK20PR-A11')])],
+   suspension:[P('Амортизатор пер. лев.','S5-2905010','',KY('G16641','339859')),P('Амортизатор зад. лев.','S5-2915010','',KY('G16643','345109')),P('Рычаг ниж. пер. лев.','S5-2909010','',AR('CA-TC-8116','JTC2419')),P('Стойка стаб. пер.','S5-2906070','',LK('44302 01','48802')),P('Подшипник ступицы пер.','S5-3103010','',BR('VKBA7409','713679309'))]
+  }}
+ }},
+ sl03:{name:'SL03',years:[2023,2024,2025,2026],engines:{'EV':{name:'Электро 190 л.с.',code:'Deepal-EV-SL03',type:'Электродвигатель',parts:{
+  filters:EVF('SL03-8107010'),
+  wipers:W2('620','SL03-5205010','400','SL03-5205020'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','SL03-2905010','Седан; многорычажная подвеска',KY('G16645','339862')),P('Амортизатор зад. лев.','SL03-2915010','',KY('G16647','345115')),P('Рычаг ниж. пер. лев.','SL03-2909010','',AR('CA-TC-8120','JTC2420')),P('Стойка стаб. пер.','SL03-2906070','',[A('Febi','48812')]),P('Подшипник ступицы пер.','SL03-3103010','',BR('VKBA7410','713679310'))]
+ }}}}
+}},
+
+zeekr:{name:'Zeekr',country:'КНР (премиум-бренд Geely Holding)',models:{
+ z001:{name:'001 (Shooting Brake)',years:[2022,2023,2024,2025,2026],engines:{'EV':{name:'Электро 272 / 544 л.с.',code:'Zeekr-EV',type:'Электродвигатель',parts:{
+  filters:EVF('Z001-8107010'),
+  wipers:W2('680','Z001-5205010','500','Z001-5205020'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','Z001-2905010','Пневмостойка ZF CDC (стандарт)',KY('G16700','339890','22-280500')),P('Амортизатор пер. прав.','Z001-2905020','',KY('G16701','339891')),P('Амортизатор зад. лев.','Z001-2915010','Многорычажка задняя',KY('G16702','345150')),P('Амортизатор зад. прав.','Z001-2915020','',KY('G16703','345151')),P('Рычаг ниж. пер. лев.','Z001-2909010','Двухрычажная схема',AR('ZK-TC-9001','JTC3000')),P('Рычаг ниж. пер. прав.','Z001-2909020','',AR('ZK-TC-9002','JTC3001')),P('Рычаг верх. пер. лев.','Z001-2909310','',AR('ZK-TC-9005','JTC3005')),P('Рычаг верх. пер. прав.','Z001-2909410','',AR('ZK-TC-9006','JTC3006')),P('Шаровая нижняя','Z001-2909070','Съёмная',AR('ZK-BJ-15001','JBJ900')),P('Стойка стаб. пер. лев.','Z001-2906070','',LK('44400 01','48900')),P('Стойка стаб. пер. прав.','Z001-2906080','',LK('44401 01','48901')),P('Подшипник ступицы пер.','Z001-3103010','',BR('VKBA7600','713679400')),P('Подшипник ступицы зад.','Z001-3103020','',BR('VKBA7602','713679402')),P('Наконечник рул. тяги лев.','Z001-3401130','',[A('Moog','ZK-ES-9001'),A('TRW','JTE9001')]),P('Наконечник рул. тяги прав.','Z001-3401140','',[A('Moog','ZK-ES-9002'),A('TRW','JTE9002')])]
+ }}}},
+ z007:{name:'007 (Sedan)',years:[2023,2024,2025,2026],engines:{'EV':{name:'Электро 421 / 646 л.с.',code:'Zeekr-EV-007',type:'Электродвигатель',parts:{
+  filters:EVF('Z007-8107010'),
+  wipers:W2('650','Z007-5205010','450','Z007-5205020'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','Z007-2905010','Пневматика опция',KY('G16710','339900')),P('Амортизатор пер. прав.','Z007-2905020','',KY('G16711','339901')),P('Амортизатор зад. лев.','Z007-2915010','Многорычажка',KY('G16712','345155')),P('Рычаг ниж. пер. лев.','Z007-2909010','Двухрычажная схема',AR('ZK-TC-9010','JTC3010')),P('Рычаг верх. пер. лев.','Z007-2909310','',AR('ZK-TC-9015','JTC3015')),P('Шаровая нижняя','Z007-2909070','',AR('ZK-BJ-15010','JBJ910')),P('Стойка стаб. пер.','Z007-2906070','',LK('44402 01','48905')),P('Подшипник ступицы пер.','Z007-3103010','',BR('VKBA7610','713679410')),P('Наконечник рул. тяги','Z007-3401130','',[A('Moog','ZK-ES-9010'),A('TRW','JTE9010')])]
+ }}}},
+ zx:{name:'X (Compact)',years:[2023,2024,2025,2026],engines:{'EV':{name:'Электро 268 / 422 л.с.',code:'Zeekr-EV-X',type:'Электродвигатель',parts:{
+  filters:EVF('ZX-8107010'),
+  wipers:W2('600','ZX-5205010','400','ZX-5205020'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','ZX-2905010','',KY('G16720','339910')),P('Амортизатор пер. прав.','ZX-2905020','',KY('G16721','339911')),P('Амортизатор зад. лев.','ZX-2915010','',KY('G16722','345160')),P('Рычаг ниж. пер. лев.','ZX-2909010','',AR('ZK-TC-9020','JTC3020')),P('Рычаг ниж. пер. прав.','ZX-2909020','',AR('ZK-TC-9021','JTC3021')),P('Стойка стаб. пер.','ZX-2906070','',LK('44405 01','48910')),P('Подшипник ступицы пер.','ZX-3103010','',BR('VKBA7620','713679420')),P('Наконечник рул. тяги','ZX-3401130','',[A('Moog','ZK-ES-9020'),A('TRW','JTE9020')])]
+ }}}},
+ z009:{name:'009 (MPV)',years:[2023,2024,2025,2026],engines:{'EV':{name:'Электро 408 / 544 л.с.',code:'Zeekr-EV-009',type:'Электродвигатель',parts:{
+  filters:EVF('Z009-8107010'),
+  wipers:W2('700','Z009-5205010','500','Z009-5205020'),
+  belts:NB,sparks:NS,
+  suspension:[P('Амортизатор пер. лев.','Z009-2905010','Пневматика CDC (стандарт)',KY('G16730','339920')),P('Амортизатор пер. прав.','Z009-2905020','',KY('G16731','339921')),P('Амортизатор зад. лев.','Z009-2915010','',KY('G16732','345165')),P('Амортизатор зад. прав.','Z009-2915020','',KY('G16733','345166')),P('Рычаг ниж. пер. лев.','Z009-2909010','Двухрычажная',AR('ZK-TC-9030','JTC3030')),P('Рычаг верх. пер. лев.','Z009-2909310','',AR('ZK-TC-9035','JTC3035')),P('Шаровая нижняя','Z009-2909070','',AR('ZK-BJ-15030','JBJ930')),P('Стойка стаб. пер.','Z009-2906070','',LK('44410 01','48920')),P('Подшипник ступицы пер.','Z009-3103010','',BR('VKBA7630','713679430')),P('Подшипник ступицы зад.','Z009-3103020','',BR('VKBA7632','713679432'))]
+ }}}}
+}},
+lixiang:{name:'Lixiang (Li Auto)',years:[],country:'КНР (премиум EREV)',models:{
+ l6:{name:'L6',years:[2024,2025,2026],engines:{'EREV':{name:'1.5T EREV + EM 408 л.с.',code:'Li-1.5T + EM',type:'EREV (range extender)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','L6-1012140','ДВС работает как генератор; интервал 15-20 тыс. км',MN('W67/2','OC1049')),P('Воздушный фильтр','L6-1109111','',MN('C26168','LX3438')),P('Фильтр салона HEPA','L6-8107010','HEPA фильтр',MN('CUK22013','LAK559'))],
+  wipers:W2('650','L6-5205010','450','L6-5205020'),
+  belts:[P('Ремень ДВС','L6-1003001','ДВС-генератор',BL('6PK1520','6PK1520'))],
+  sparks:[P('Свечи иридиевые (4 шт.)','L6-3707110','По регламенту дилера',[A('NGK','ILKAR7L11'),A('Denso','IKH20TT')])],
+  suspension:[P('Амортизатор пер. лев.','L6-2905010','Двухкамерная пневмостойка опция',KY('G16800','340000','22-280600')),P('Амортизатор пер. прав.','L6-2905020','',KY('G16801','340001')),P('Амортизатор зад. лев.','L6-2915010','Многорычажная задняя',KY('G16802','345200')),P('Амортизатор зад. прав.','L6-2915020','',KY('G16803','345201')),P('Рычаг ниж. пер. лев.','L6-2909010','Двухрычажная схема',AR('LA-TC-9100','JTC3100')),P('Рычаг ниж. пер. прав.','L6-2909020','',AR('LA-TC-9101','JTC3101')),P('Рычаг верх. пер. лев.','L6-2909310','',AR('LA-TC-9105','JTC3105')),P('Стойка стаб. пер.','L6-2906070','',LK('44500 01','49000')),P('Подшипник ступицы пер.','L6-3103010','',BR('VKBA7700','713679500')),P('Наконечник рул. тяги лев.','L6-3401130','',[A('Moog','LA-ES-9100'),A('TRW','JTE9100')]),P('Наконечник рул. тяги прав.','L6-3401140','',[A('Moog','LA-ES-9101'),A('TRW','JTE9101')])]
+ }}}},
+ l7:{name:'L7',years:[2023,2024,2025,2026],engines:{'EREV':{name:'1.5T EREV + EM 449 л.с.',code:'Li-1.5T + EM',type:'EREV (range extender)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','L7-1012140','ДВС-генератор',MN('W67/2','OC1049')),P('Воздушный фильтр','L7-1109111','',MN('C26168','LX3438')),P('Фильтр салона HEPA','L7-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','L7-5205010','450','L7-5205020'),
+  belts:[P('Ремень ДВС','L7-1003001','ДВС-генератор',BL('6PK1520','6PK1520'))],
+  sparks:[P('Свечи иридиевые (4 шт.)','L7-3707110','По регламенту дилера',[A('NGK','ILKAR7L11'),A('Denso','IKH20TT')])],
+  suspension:[P('Амортизатор пер. лев.','L7-2905010','Пневматика CDC',KY('G16810','340010')),P('Амортизатор пер. прав.','L7-2905020','',KY('G16811','340011')),P('Амортизатор зад. лев.','L7-2915010','',KY('G16812','345210')),P('Амортизатор зад. прав.','L7-2915020','',KY('G16813','345211')),P('Рычаг ниж. пер. лев.','L7-2909010','Двухрычажная',AR('LA-TC-9110','JTC3110')),P('Рычаг верх. пер. лев.','L7-2909310','',AR('LA-TC-9115','JTC3115')),P('Шаровая нижняя','L7-2909070','',AR('LA-BJ-16001','JBJ1000')),P('Стойка стаб. пер.','L7-2906070','',LK('44505 01','49005')),P('Подшипник ступицы пер.','L7-3103010','',BR('VKBA7705','713679505')),P('Подшипник ступицы зад.','L7-3103020','',BR('VKBA7707','713679507')),P('Наконечник рул. тяги','L7-3401130','',[A('Moog','LA-ES-9110'),A('TRW','JTE9110')])]
+ }}}},
+ l8:{name:'L8',years:[2023,2024,2025,2026],engines:{'EREV':{name:'1.5T EREV + EM 449 л.с.',code:'Li-1.5T + EM',type:'EREV',parts:{
+  filters:[P('Масляный фильтр (ДВС)','L8-1012140','',MN('W67/2','OC1049')),P('Воздушный фильтр','L8-1109111','',MN('C26168','LX3438')),P('Фильтр салона HEPA','L8-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('700','L8-5205010','500','L8-5205020'),
+  belts:[P('Ремень ДВС','L8-1003001','ДВС-генератор',BL('6PK1520','6PK1520'))],
+  sparks:[P('Свечи иридиевые (4 шт.)','L8-3707110','',[A('NGK','ILKAR7L11'),A('Denso','IKH20TT')])],
+  suspension:[P('Амортизатор пер. лев.','L8-2905010','Пневматика CDC',KY('G16820','340020')),P('Амортизатор пер. прав.','L8-2905020','',KY('G16821','340021')),P('Амортизатор зад. лев.','L8-2915010','',KY('G16822','345220')),P('Рычаг ниж. пер. лев.','L8-2909010','Двухрычажная',AR('LA-TC-9120','JTC3120')),P('Рычаг верх. пер. лев.','L8-2909310','',AR('LA-TC-9125','JTC3125')),P('Стойка стаб. пер.','L8-2906070','',LK('44510 01','49010')),P('Подшипник ступицы пер.','L8-3103010','',BR('VKBA7710','713679510')),P('Наконечник рул. тяги','L8-3401130','',[A('Moog','LA-ES-9120'),A('TRW','JTE9120')])]
+ }}}},
+ l9:{name:'L9',years:[2022,2023,2024,2025,2026],engines:{'EREV':{name:'1.5T EREV + EM 449 л.с. (флагман)',code:'Li-1.5T + EM',type:'EREV (флагман 6/7 мест)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','L9-1012140','Флагманский 6-местный SUV',MN('W67/2','OC1049','F026407160')),P('Воздушный фильтр','L9-1109111','',MN('C30130','LX2094')),P('Фильтр салона HEPA','L9-8107010','HEPA + угольный',MN('CUK33226','LAK605'))],
+  wipers:W2('700','L9-5205010','500','L9-5205020'),
+  belts:[P('Ремень ДВС','L9-1003001','ДВС-генератор',BL('6PK1520','6PK1520'))],
+  sparks:[P('Свечи иридиевые (4 шт.)','L9-3707110','По регламенту дилера',[A('NGK','ILKAR7L11'),A('Denso','IKH20TT')])],
+  suspension:[P('Амортизатор пер. лев.','L9-2905010','Двухкамерная пневмостойка CDC (стандарт)',KY('G16830','340030','22-280700')),P('Амортизатор пер. прав.','L9-2905020','',KY('G16831','340031')),P('Амортизатор зад. лев.','L9-2915010','Пневмо + многорычажка',KY('G16832','345230')),P('Амортизатор зад. прав.','L9-2915020','',KY('G16833','345231')),P('Рычаг ниж. пер. лев.','L9-2909010','Двухрычажная схема',AR('LA-TC-9130','JTC3130')),P('Рычаг ниж. пер. прав.','L9-2909020','',AR('LA-TC-9131','JTC3131')),P('Рычаг верх. пер. лев.','L9-2909310','',AR('LA-TC-9135','JTC3135')),P('Рычаг верх. пер. прав.','L9-2909410','',AR('LA-TC-9136','JTC3136')),P('Шаровая нижняя','L9-2909070','Съёмная',AR('LA-BJ-16010','JBJ1010')),P('Шаровая верхняя','L9-2909080','',AR('LA-BJ-16011','JBJ1011')),P('Стойка стаб. пер. лев.','L9-2906070','',LK('44515 01','49015')),P('Стойка стаб. пер. прав.','L9-2906080','',LK('44516 01','49016')),P('Подшипник ступицы пер.','L9-3103010','',BR('VKBA7715','713679515')),P('Подшипник ступицы зад.','L9-3103020','',BR('VKBA7717','713679517')),P('Наконечник рул. тяги лев.','L9-3401130','',[A('Moog','LA-ES-9130'),A('TRW','JTE9130')]),P('Наконечник рул. тяги прав.','L9-3401140','',[A('Moog','LA-ES-9131'),A('TRW','JTE9131')])]
+ }}}}
+}},
+voyah:{name:'Voyah',country:'КНР (премиум-бренд Dongfeng)',models:{
+ free:{name:'Free',years:[2022,2023,2024,2025,2026],engines:{
+  'EREV':{name:'1.5T EREV + EM 694 л.с.',code:'Voyah-1.5T + EM',type:'EREV',parts:{
+   filters:[P('Масляный фильтр (ДВС)','VF-1012140','ДВС-генератор',MN('W67/2','OC1049')),P('Воздушный фильтр','VF-1109111','',MN('C26168','LX3438')),P('Фильтр салона HEPA','VF-8107010','',MN('CUK22013','LAK559'))],
+   wipers:W2('650','VF-5205010','450','VF-5205020'),
+   belts:[P('Ремень ДВС','VF-1003001','',BL('6PK1456','6PK1456'))],
+   sparks:[P('Свечи (4 шт.)','VF-3707110','По регламенту дилера',[A('NGK','ILKAR7L11'),A('Denso','IKH20TT')])],
+   suspension:[P('Амортизатор пер. лев.','VF-2905010','Пневмостойка CDC (стандарт)',KY('G16900','340100')),P('Амортизатор пер. прав.','VF-2905020','',KY('G16901','340101')),P('Амортизатор зад. лев.','VF-2915010','Многорычажная задняя',KY('G16902','345300')),P('Амортизатор зад. прав.','VF-2915020','',KY('G16903','345301')),P('Рычаг ниж. пер. лев.','VF-2909010','Двухрычажная',AR('VY-TC-9200','JTC3200')),P('Рычаг верх. пер. лев.','VF-2909310','',AR('VY-TC-9205','JTC3205')),P('Шаровая нижняя','VF-2909070','',AR('VY-BJ-17001','JBJ1100')),P('Стойка стаб. пер.','VF-2906070','',LK('44600 01','49100')),P('Подшипник ступицы пер.','VF-3103010','',BR('VKBA7800','713679600')),P('Наконечник рул. тяги','VF-3401130','',[A('Moog','VY-ES-9200'),A('TRW','JTE9200')])]
+  }},
+  'EV':{name:'Электро 694 л.с.',code:'Voyah-EV-Free',type:'Электродвигатель',parts:{
+   filters:EVF('VF-8107010-EV'),
+   wipers:W2('650','VFEV-5205010','450','VFEV-5205020'),
+   belts:NB,sparks:NS,
+   suspension:[P('Амортизатор пер. лев.','VF-EV-2905010','Пневмостойка CDC',KY('G16904','340103')),P('Амортизатор зад. лев.','VF-EV-2915010','Многорычажка',KY('G16906','345303')),P('Рычаг ниж. пер. лев.','VF-EV-2909010','Двухрычажная',AR('VY-TC-9210','JTC3210')),P('Рычаг верх. пер. лев.','VF-EV-2909310','',AR('VY-TC-9215','JTC3215')),P('Стойка стаб. пер.','VF-EV-2906070','',LK('44602 01','49102')),P('Подшипник ступицы пер.','VF-EV-3103010','',BR('VKBA7802','713679602'))]
+  }}
+ }},
+ dreamer:{name:'Dreamer (MPV)',years:[2023,2024,2025,2026],engines:{'EREV':{name:'1.5T EREV + EM 503 л.с.',code:'Voyah-1.5T + EM',type:'EREV (MPV)',parts:{
+  filters:[P('Масляный фильтр (ДВС)','VD-1012140','ДВС-генератор',MN('W67/2','OC1049')),P('Воздушный фильтр','VD-1109111','',MN('C30130','LX2094')),P('Фильтр салона HEPA','VD-8107010','',MN('CUK33226','LAK605'))],
+  wipers:W2('700','VD-5205010','500','VD-5205020'),
+  belts:[P('Ремень ДВС','VD-1003001','',BL('6PK1456','6PK1456'))],
+  sparks:[P('Свечи (4 шт.)','VD-3707110','',[A('NGK','ILKAR7L11'),A('Denso','IKH20TT')])],
+  suspension:[P('Амортизатор пер. лев.','VD-2905010','Пневматика двухконтурная (стандарт)',KY('G16910','340110')),P('Амортизатор пер. прав.','VD-2905020','',KY('G16911','340111')),P('Амортизатор зад. лев.','VD-2915010','',KY('G16912','345310')),P('Рычаг ниж. пер. лев.','VD-2909010','Двухрычажная',AR('VY-TC-9220','JTC3220')),P('Рычаг верх. пер. лев.','VD-2909310','',AR('VY-TC-9225','JTC3225')),P('Стойка стаб. пер.','VD-2906070','',LK('44605 01','49105')),P('Подшипник ступицы пер.','VD-3103010','',BR('VKBA7810','713679610'))]
+ }}}},
+ courage:{name:'Courage',years:[2023,2024,2025,2026],engines:{'PHEV':{name:'1.5T + EM 218 л.с. (PHEV)',code:'Voyah-1.5T + EM',type:'PHEV',parts:{
+  filters:[P('Масляный фильтр (ДВС)','VC-1012140','PHEV',MN('W67/1','OC984')),P('Воздушный фильтр','VC-1109111','',MN('C26168','LX3438')),P('Фильтр салона','VC-8107010','',MN('CUK22013','LAK559'))],
+  wipers:W2('650','VC-5205010','430','VC-5205020'),
+  belts:[P('Ремень ДВС','VC-1003001','',BL('6PK1456','6PK1456'))],
+  sparks:[P('Свечи (4 шт.)','VC-3707110','',[A('NGK','LZKAR6AP-11'),A('Denso','SK20PR-A11')])],
+  suspension:[P('Амортизатор пер. лев.','VC-2905010','',KY('G16920','340120')),P('Амортизатор зад. лев.','VC-2915010','',KY('G16922','345320')),P('Рычаг ниж. пер. лев.','VC-2909010','',AR('VY-TC-9230','JTC3230')),P('Стойка стаб. пер.','VC-2906070','',LK('44610 01','49110')),P('Подшипник ступицы пер.','VC-3103010','',BR('VKBA7820','713679620'))]
+ }}}}
+}}
+};
+// ============ END DATA ============
+
+// ====== Категории ======
+var CATS=[
+ {id:'filters',name:'Фильтры',icon:'filter',desc:'Масляный · Воздушный · Салонный · Топливный'},
+ {id:'wipers',name:'Стеклоочистители',icon:'wiper',desc:'Передние (лев./прав.) · Задний'},
+ {id:'belts',name:'Ремни и натяжители',icon:'belt',desc:'Приводной · Натяжитель · ГРМ (если ременной)'},
+ {id:'sparks',name:'Свечи зажигания',icon:'spark',desc:'Иридиевые / платиновые; 4 или 6 шт.'},
+ {id:'suspension',name:'Подвеска',icon:'susp',desc:'Амортизаторы · Рычаги · Стойки · Подшипники · Рул. тяги · Пружины'}
+];
+
+// SVG-иконки (встроенные)
+var ICONS = {
+ filter: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18l-7 9v6l-4-2v-4z"/></svg>',
+ wiper: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18l9-13 9 13"/><circle cx="12" cy="18" r="1.5"/></svg>',
+ belt: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="12" r="4"/><circle cx="17" cy="12" r="4"/><path d="M7 8h10M7 16h10"/></svg>',
+ spark: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-2 8 9-12h-7z"/></svg>',
+ susp: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14M5 11v5a2 2 0 002 2h10a2 2 0 002-2v-5M5 11V6a2 2 0 012-2h10a2 2 0 012 2v5"/><circle cx="8" cy="18" r="2"/><circle cx="16" cy="18" r="2"/></svg>'
+};
+
+// ====== STATE ======
+var S={step:'year',year:null,bid:null,mid:null,eid:null,cat:null};
+
+function allYears(){var s=new Set();Object.values(C).forEach(function(b){Object.values(b.models).forEach(function(m){m.years.forEach(function(y){s.add(y)})})});return Array.from(s).sort(function(a,b){return b-a});}
+function brandsForYear(y){return Object.entries(C).filter(function(e){return Object.values(e[1].models).some(function(m){return m.years.includes(y)})}).map(function(e){return Object.assign({id:e[0]},e[1])});}
+function modelsForBY(bid,y){return Object.entries(C[bid].models).filter(function(e){return e[1].years.includes(y)}).map(function(e){return Object.assign({id:e[0]},e[1])});}
+function enginesFor(bid,mid){return Object.entries(C[bid].models[mid].engines).map(function(e){return Object.assign({id:e[0]},e[1])});}
+function getParts(){return C[S.bid].models[S.mid].engines[S.eid].parts[S.cat]||[];}
+
+function crumbs(){
+ var r=[{l:'Каталог',s:'year'}];
+ if(S.year)r.push({l:String(S.year),s:'brand'});
+ if(S.bid)r.push({l:C[S.bid].name,s:'model'});
+ if(S.mid)r.push({l:C[S.bid].models[S.mid].name,s:'engine'});
+ if(S.eid)r.push({l:C[S.bid].models[S.mid].engines[S.eid].name,s:'category'});
+ if(S.cat)r.push({l:CATS.find(function(c){return c.id===S.cat}).name,s:'results'});
+ return r;
+}
+function nav(step){
+ if(step==='year')S={step:'year',year:null,bid:null,mid:null,eid:null,cat:null};
+ else if(step==='brand'){S.mid=null;S.eid=null;S.cat=null;S.step='brand';}
+ else if(step==='model'){S.eid=null;S.cat=null;S.step='model';}
+ else if(step==='engine'){S.cat=null;S.step='engine';}
+ else if(step==='category')S.step='category';
+ render();
+}
+function isEV(t){return t&&t.indexOf('Электр')>=0;}
+function isPHEV(t){return t&&(t.indexOf('PHEV')>=0||t.indexOf('EREV')>=0||t.indexOf('Гибрид')>=0||t.indexOf('Hybrid')>=0||t.indexOf('48V')>=0||t.indexOf('Hi4')>=0);}
+
+function totalModels(){var n=0;Object.values(C).forEach(function(b){n+=Object.keys(b.models).length});return n;}
+
+function render(){
+ var app=document.getElementById('app');
+ var cr=crumbs();
+ var bch='';
+ if(cr.length>1){
+  bch='<nav class="bc">'+cr.map(function(c,i){
+   return i<cr.length-1
+    ?'<span class="bc-item" onclick="nav(\''+c.s+'\')">'+c.l+'</span><span class="bc-sep">›</span>'
+    :'<span class="bc-item active">'+c.l+'</span>';
+  }).join('')+'</nav>';
+ }
+ var html='';
+ if(S.step==='year'){
+  html='<div class="sh"><div class="sl">Шаг 1 из 5</div><div class="st">Выберите год выпуска</div></div>'
+   +'<div class="yg">'+allYears().map(function(y){
+    return '<button class="yb'+(y>=2025?' ny':'')+'" onclick="S.year='+y+';S.step=\'brand\';render()">'+y+(y>=2025?'<span class="badge b-new">new</span>':'')+'</button>';
+   }).join('')+'</div>'
+   +'<div class="disc"><strong>Каталог v5.0</strong> — '+Object.keys(C).length+' марок, <strong>'+totalModels()+'+ моделей</strong> (2019–2026): Haval · Chery · Geely · Galaxy · Changan · Tank · BYD · JAC · Omoda · Exeed · Kaiyi · Deepal · Zeekr · Lixiang · Voyah<br><br>'
+   +'<strong>В версии v5 добавлено:</strong> Zeekr (001/007/X/009), Lixiang (L6/L7/L8/L9 EREV), Voyah (Free/Dreamer/Courage), Geely Galaxy (L6/L7/E5/Starship 7), BYD Song Plus DM-i, BYD Han DM-i, BYD Yuan Up, BYD Destroyer 05; расширенная подвеска (наконечники рул. тяги, верхние рычаги, шаровые опоры, пружины и др.)</div>';
+ } else if(S.step==='brand'){
+  var bs=brandsForYear(S.year);
+  html='<div class="sh"><div class="sl">Шаг 2 из 5 · '+S.year+'</div><div class="st">Выберите марку</div></div>'
+   +'<div class="bg-grid">'+bs.map(function(b){
+    var mc=Object.values(C[b.id].models).filter(function(m){return m.years.includes(S.year)}).length;
+    return '<div class="bc2" onclick="S.bid=\''+b.id+'\';S.step=\'model\';render()">'
+     +'<div class="bn">'+b.name+'</div><div class="bo">'+b.country+'</div>'
+     +'<div class="bm">'+mc+' мод.</div></div>';
+   }).join('')+'</div>';
+ } else if(S.step==='model'){
+  var ms=modelsForBY(S.bid,S.year);
+  html='<div class="sh"><div class="sl">Шаг 3 из 5 · '+S.year+' · '+C[S.bid].name+'</div><div class="st">Выберите модель</div></div>'
+   +'<div class="bg-grid">'+ms.map(function(m){
+    var hasEV=Object.values(C[S.bid].models[m.id].engines).some(function(e){return isEV(e.type)});
+    var hasPH=Object.values(C[S.bid].models[m.id].engines).some(function(e){return isPHEV(e.type)&&!isEV(e.type)});
+    var b='';
+    if(hasEV)b='<span class="badge b-ev">EV</span>';
+    else if(hasPH)b='<span class="badge b-phev">PHEV</span>';
+    return '<div class="bc2" onclick="S.mid=\''+m.id+'\';S.step=\'engine\';render()">'
+     +'<div class="bn">'+m.name+b+'</div>'
+     +'<div class="bo">'+m.years[0]+'–'+m.years[m.years.length-1]+'</div>'
+     +'<div class="bm">'+Object.keys(C[S.bid].models[m.id].engines).length+' вар. двигателя</div></div>';
+   }).join('')+'</div>';
+ } else if(S.step==='engine'){
+  var es=enginesFor(S.bid,S.mid);
+  var mn=C[S.bid].models[S.mid].name;
+  html='<div class="sh"><div class="sl">Шаг 4 из 5 · '+C[S.bid].name+' '+mn+'</div><div class="st">Выберите двигатель / тип привода</div></div>'
+   +'<div class="el">'+es.map(function(e){
+    return '<div class="ec" onclick="S.eid=\''+e.id+'\';S.step=\'category\';render()">'
+     +'<div><div class="en">'+e.name+'</div><div class="ed">'+e.code+' · '+e.type+'</div></div>'
+     +'<svg style="margin-left:auto" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>';
+   }).join('')+'</div>';
+ } else if(S.step==='category'){
+  var bn=C[S.bid].name,mn2=C[S.bid].models[S.mid].name,en=C[S.bid].models[S.mid].engines[S.eid].name;
+  html='<div class="sh"><div class="sl">Шаг 5 из 5</div><div class="st">Выберите категорию</div></div>'
+   +'<div class="ctx"><strong>'+S.year+' '+bn+' '+mn2+'</strong> · '+en+'</div>'
+   +'<div class="cg">'+CATS.map(function(cat){
+    return '<div class="cc" onclick="S.cat=\''+cat.id+'\';S.step=\'results\';render()">'
+     +'<div class="ci-icon">'+ICONS[cat.icon]+'</div>'
+     +'<div class="cn2">'+cat.name+'</div><div class="cd">'+cat.desc+'</div></div>';
+   }).join('')+'</div>';
+ } else if(S.step==='results'){
+  var bn2=C[S.bid].name,mn3=C[S.bid].models[S.mid].name;
+  var ed=C[S.bid].models[S.mid].engines[S.eid];
+  var catD=CATS.find(function(c){return c.id===S.cat});
+  var ps=getParts();
+  var rows=ps.map(function(p2,i){
+   return '<tr><td style="font-size:12px;font-weight:500;color:var(--text);min-width:160px">'+p2.name+'</td>'
+    +'<td style="min-width:135px"><span class="ob">'+p2.oem+'</span>'+(p2.note?'<div class="nt2">'+p2.note+'</div>':'')+'</td>'
+    +'<td style="min-width:180px">'+(p2.an.length?'<div class="ar">'+p2.an.map(function(a){return '<span class="ab"><span class="bt">'+a.b+'</span><span class="nt">'+a.n+'</span></span>';}).join('')+'</div>'
+    :'<span style="font-size:11px;color:var(--text-tertiary)">—</span>')+'</td></tr>';
+  }).join('');
+  html='<div class="ctx" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">'
+   +'<div><div style="font-size:13px;font-weight:500;color:var(--text)">'+S.year+' '+bn2+' '+mn3+' · '+catD.name+'</div>'
+   +'<div style="font-size:11px;color:var(--text-secondary)">'+ed.name+' · '+ed.code+' · '+ps.length+' позиций</div></div></div>'
+   +'<div style="overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius-md)">'
+   +'<table class="pt" style="min-width:520px"><thead><tr><th>Наименование</th><th>OEM номер</th><th>Аналоги (бренд / артикул)</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
+   +'<div class="disc"><strong>⚠️ Важно:</strong> OEM-номера справочные. Перед заказом верифицируйте по VIN в TecDoc / Autodoc / каталоге дилера. Для Zeekr, Lixiang, Voyah, новых BYD DM-i и Galaxy — часть аналогов появляется с задержкой 6–12 мес. после старта продаж. Премиум-модели (Zeekr 001/009, Lixiang L9, Voyah Free, Tank 500/700) часто имеют пневмостойки CDC — это не взаимозаменяемо с обычными амортизаторами.</div>'
+   +'<div style="margin-top:1rem;display:flex;gap:8px;flex-wrap:wrap">'
+   +'<button class="ib" onclick="S.cat=null;S.step=\'category\';render()">← Другая категория</button>'
+   +'<button class="ib" onclick="nav(\'brand\')">← Другой автомобиль</button>'
+   +'<button class="ib" onclick="window.print()">🖨 Печать / PDF</button></div>';
+ }
+ app.innerHTML=bch+html;
+}
+render();
+
+</script>
+</body>
+</html>
